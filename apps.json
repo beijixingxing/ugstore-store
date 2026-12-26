@@ -118,7 +118,7 @@
       "version": "0.1.0",
       "upk_version": "0.1.0.0003",
       "download_urls": {
-        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/amd64_nasync_com.beijixing.ugstore_0.1.0.0003.upk"
+        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/ugstore-0.1.0.0003.amd64.upk"
       },
       "service_port": 28198,
       "icon_url": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/ugstore.png",
