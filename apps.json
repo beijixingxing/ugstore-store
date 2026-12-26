@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0019",
+      "upk_version": "0.1.0.0020",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0019.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0019.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0020.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0020.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0019：修复已安装应用「打开」会跳浏览器的问题——在 UGOS 桌面窗口内改用官方桌面能力直接打开应用窗口；仅在普通浏览器访问商店时才回退到应用网关地址打开。",
+      "post_install_note": "0020：关于页移除无法打开的 ugapps.beijixing.chat 链接，仅保留商店源仓库链接；应用元数据官网链接改为商店源仓库。",
       "subtitle": "第三方应用商店"
     }
   ]
