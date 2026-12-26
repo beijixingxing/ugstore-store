@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0022",
+      "upk_version": "0.1.0.0023",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0022.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0022.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0023.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0023.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0022：顶栏改为无框透明行，与页面底色和侧栏色彩统一（亮/暗主题均生效）；暗色主题降低背景彩色光晕、收敛侧栏与卡片底色，整体更沉稳一致；其余功能与 0021 相同。",
+      "post_install_note": "0023：暗色主题重做为扁平深灰风格——页面与顶栏统一近黑底色、侧栏略浅、Hero 与卡片纯深灰无彩色光晕、选中态中性；亮色主题保持原风格。",
       "subtitle": "第三方应用商店"
     }
   ]
