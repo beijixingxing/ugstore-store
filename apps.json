@@ -155,10 +155,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0028",
+      "upk_version": "0.1.0.0029",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0028.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0028.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0029.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0029.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore-0028.png",
@@ -168,7 +168,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0028：全新 UGStore 品牌 Logo（购物袋 + 应用格子）——侧边栏、关于页、开发者接入页、应用图标与商店目录同步更新。",
+      "post_install_note": "0029：侧边栏精简为单行条目（设置 / 开发者接入要求 / 关于 版本号）；有新版时「关于」显示红点，进入关于页可在版本号旁直接点击更新。",
       "subtitle": "第三方应用商店"
     }
   ],
