@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0015",
+      "upk_version": "0.1.0.0016",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0015.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0015.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0016.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0016.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0015：点「安装 / 更新」原地执行，不再跳进详情（点应用卡片/条目才进详情）；「关于 UGStore」改为独立关于页；移除冗余的「目录精选」，首页更简洁（目录源说明移到概览卡下方、应用卡片放大）；保留顶栏不吸顶、侧栏设置与自定义目录源、单一刷新按钮。",
+      "post_install_note": "0016：刷新成功提示改为简洁的「刷新成功」并显示在页面顶部（不再出现在底部）；清理关于页与产品文案；保留原地安装/更新不跳详情、独立关于页、自定义目录源、无目录精选首页。",
       "subtitle": "第三方应用商店"
     }
   ]
