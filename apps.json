@@ -155,20 +155,20 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0027",
+      "upk_version": "0.1.0.0028",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0027.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0027.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0028.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0028.upk"
       },
       "service_port": 28198,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore-0028.png",
       "download_count": 0,
       "category": "utility",
       "platforms": [
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0027：侧边栏新增「开发者接入」页面，说明官方目录 GitHub PR 登记流程、应用源字段与自测要求；登记后的应用更新由开发者自己的目录源自动生效，无需重复提 PR。",
+      "post_install_note": "0028：全新 UGStore 品牌 Logo（购物袋 + 应用格子）——侧边栏、关于页、开发者接入页、应用图标与商店目录同步更新。",
       "subtitle": "第三方应用商店"
     }
   ],
