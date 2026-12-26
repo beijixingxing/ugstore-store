@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-26",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0004",
+      "upk_version": "0.1.0.0005",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0004.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0004.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0005.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0005.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0004：已安装状态改由本机网关探测（不依赖扫描包目录）；只展示商店目录里的应用（去掉内置目录与「未上架」）；已安装应用正确显示「已安装 / 更新」。",
+      "post_install_note": "0005：新增「卸载」功能——在应用设置填写 UGOS 访问令牌（绿联云客户端 → 个人中心 → 本地账号 → 访问与授权 → 访问令牌，勾选应用卸载权限）后可在已安装列表/详情页一键卸载；下载改为 fetch+blob，失败弹窗不再跳页；窗口切回自动刷新已安装状态。",
       "subtitle": "第三方应用商店"
     }
   ]
