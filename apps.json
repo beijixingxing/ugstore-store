@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-26",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0007",
+      "upk_version": "0.1.0.0008",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0007.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0007.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0008.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0008.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0007：安装/更新/卸载改为真·直连——在应用设置填写 UGOS 管理员账号与密码后，Warden 用该账号登录本机网关并调用应用中心接口，把 UPK 直接上传安装到 NAS（不再下载到电脑）并支持一键卸载；所有已安装应用（含商店自身）均可卸载。",
+      "post_install_note": "0008：UGOS 管理员账号与密码改到商店设置里填写（右上角头像 → 商店设置，只需一次；保存在本机应用数据目录）；安装/更新/卸载直连本机应用中心执行。",
       "subtitle": "第三方应用商店"
     }
   ]
