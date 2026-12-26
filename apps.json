@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0014",
+      "upk_version": "0.1.0.0015",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0014.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0014.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0015.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0015.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0014：去掉右上角头像；商店设置与「关于 UGStore」移入左侧栏底部（窄屏折叠时保留图标入口）；顶部栏不再吸顶固定，随页面正常滚动；保留自定义目录源（设置里添加 apps.json）、单一顶栏刷新按钮与快速刷新。",
+      "post_install_note": "0015：点「安装 / 更新」原地执行，不再跳进详情（点应用卡片/条目才进详情）；「关于 UGStore」改为独立关于页；移除冗余的「目录精选」，首页更简洁（目录源说明移到概览卡下方、应用卡片放大）；保留顶栏不吸顶、侧栏设置与自定义目录源、单一刷新按钮。",
       "subtitle": "第三方应用商店"
     }
   ]
