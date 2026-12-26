@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0012",
+      "upk_version": "0.1.0.0013",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0012.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0012.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0013.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0013.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0012：只保留顶栏一个「刷新」按钮（去掉更新中心重复按钮）；刷新不再卡住——手动刷新经 nc 中转的 GitHub 目录（服务端并行请求 + 5 秒超时快速通道，前端 15 秒兜底），失败会停止转圈并提示仍在显示上次目录；目录默认经 nc 中转获取 GitHub 商店源（raw GitHub 备用）。保留 0011 侧栏布局与商店设置「测试账号」。",
+      "post_install_note": "0013：目录源从应用中心安装参数移到商店设置——头像菜单 →「商店设置」→「自定义目录源」，可添加/移除自己的 apps.json（与默认 GitHub 商店源合并，自定义条目同名覆盖）；只保留一处「刷新」；默认源经 nc 中转，刷新快速完成不卡住。",
       "subtitle": "第三方应用商店"
     }
   ]
