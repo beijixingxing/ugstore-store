@@ -1,0 +1,113 @@
+{
+  "apps": [
+    {
+      "appname": "com.beijixing.caddyproxy",
+      "display_name": "Caddy 反向代理 (Dev)",
+      "description": "开发测试源：macOS 风格 UI；52 个 DNS 提供商（EdgeOne/Cloudflare/阿里云/腾讯云/华为云/AWS/Google/Azure 等），支持 ACME DNS-01、自签、上传证书。仅供开发/测试。",
+      "homepage_url": "https://caddyserver.com",
+      "updated_at": "2026-11-25",
+      "version": "0.1.0",
+      "upk_version": "0.1.0.0019",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.caddyproxy_0.1.0.0019.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.caddyproxy_0.1.0.0019.upk"
+      },
+      "service_port": 28191,
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/caddyproxy.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "network",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "0019：第一批修复（凭据保存回滚、导入清空、损坏 JSON 隔离、Caddy 启停锁/孤儿清理、HTTPS 转义、管理端口保存与热切换、轮询覆盖输入、临时文件 600）。安装后关闭窗口重开。"
+    },
+    {
+      "appname": "com.beijixing.zcode",
+      "display_name": "ZCode 工作台 (Dev)",
+      "description": "开发测试源：ZCode 4.0.0 完整 Web 工作台；CN 登录使用 bigmodel.cn 套餐基址（修复“套餐查询失败”）；跟随应用主题；隐藏 webui 调试浮层；重置 webui 缩放。仅 amd64。",
+      "homepage_url": "https://zcode.z.ai",
+      "updated_at": "2026-11-25",
+      "version": "0.1.0",
+      "upk_version": "0.1.0.0005",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.zcode_0.1.0.0005.upk"
+      },
+      "service_port": 28192,
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/zcode.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "ai",
+      "platforms": [
+        "amd64"
+      ],
+      "post_install_note": "打开「ZCode 工作台」→ 应用内登录 Z.AI；CN 账号的套餐查询已指向 bigmodel.cn。若仍提示查询失败，点「配置」添加 OpenAI 兼容 provider（deepseek-flash）或使用有套餐的账号。"
+    },
+    {
+      "appname": "com.beijixing.sillytavern",
+      "display_name": "SillyTavern (Dev)",
+      "description": "SillyTavern 1.19.1 原生 inner 应用。角色卡、世界书、预设、扩展、中文界面；数据保存在 NAS。支持三种使用方式：单人直接用；桌面窗口内多人（绿联用户模式，右下角 👤 绑定用户名）；浏览器标签页多人（ST 账号体系）。扩展安装内置出网代理支持与 GitHub 镜像兼容。",
+      "homepage_url": "https://github.com/SillyTavern/SillyTavern",
+      "updated_at": "2026-11-28",
+      "version": "1.0.0",
+      "upk_version": "1.0.0.0025",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0025.upk"
+      },
+      "service_port": 28080,
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/sillytavern.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "ai",
+      "platforms": [
+        "amd64"
+      ],
+      "post_install_note": "0025：修复第三方扩展加载（三项）——① 填了出网代理但未启用（clone 必失败）② 扩展核心脚本相对引用在 /api/ug 前缀下 404 ③ module 脚本 src 改写时机过晚导致扩展 404。现核心脚本与扩展代码可免认证读取（聊天/角色/密钥仍受保护）。含 0022-0024 全部安全加固。设置三项：数据目录/启用多用户(填true)/出网代理。多用户=窗口登录，首开初始化管理员。dev 源，仅测试。"
+    },
+    {
+      "appname": "com.beijixing.weknora",
+      "display_name": "WeKnora Lite 知识库 (Dev)",
+      "description": "基于 Tencent WeKnora Lite 的本地知识库与 RAG 问答：单二进制、SQLite 本地存储、内嵌前端，支持 Ollama 与 OpenAI 兼容模型。单空间/单用户，不含多用户协作。0012 把桌面窗口顶部改成独立标题条：窗口按钮不再压在页面/侧栏上，颜色跟随明暗主题；首注册成功后自动关闭注册。",
+      "homepage_url": "https://github.com/Tencent/WeKnora",
+      "updated_at": "2026-12-06",
+      "version": "0.9.1",
+      "upk_version": "0.9.1.0012",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.weknora_0.9.1.0012.upk"
+      },
+      "service_port": 28194,
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/weknora-brand.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "utility",
+      "platforms": [
+        "amd64"
+      ],
+      "post_install_note": "0012：桌面窗口顶部的红绿灯/窗口按钮现在落在一条独立的标题条里，不再压在页面和侧栏上（侧栏折叠时红绿灯被侧栏分隔线切开的问题已修复）；标题条颜色跟随明暗主题。0011 的点击修复保留：侧栏、页头按钮、登录页右上角、抽屉关闭按钮都能点。升级后请关闭并重新打开应用窗口。直接用浏览器打开（10023/10024 或绑定域名）不受影响。应用图标/侧栏 logo 为 WeKnora 官方标识；安装后首次打开 /api/ 登录页，直接注册首个本地账号；首个账号注册成功后会立即关闭公开注册，并自动提升为 system admin。⚠ 10023/10024 直连端口仍不校验 UGOS 登录，首个注册成功前存在窗口，请安装后尽快完成注册。首注册被他人占用不会造成数据损失（全新安装为空），直接重装或清空 @appdata 数据重新初始化即可；不依赖删除用户接口。首次登录后再配置 Ollama/云端模型。"
+    },
+    {
+      "appname": "com.beijixing.shorts",
+      "display_name": "刷刷 (Dev)",
+      "description": "开发测试源·0001 链路验证版：像刷抖音一样刷 NAS 本地短视频。全屏竖滑、连播预加载、按作者和分类打散不重复；推荐算法、多用户与管理后台开发中。安装后在应用中心「配置」里选择视频文件夹。",
+      "homepage_url": "https://ugapps.beijixing.chat",
+      "updated_at": "2026-12-26",
+      "version": "0.1.0",
+      "upk_version": "0.1.0.0001",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.shorts_0.1.0.0001.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.shorts_0.1.0.0001.upk"
+      },
+      "service_port": 28199,
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/shorts.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "media",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "0001 链路验证版：安装后在应用中心「配置」里把「视频文件夹 1」选成你的短视频目录（可再填 2、3），然后「停止 → 启动」一次。打开后点左上角「诊断」可查看目录是否可读、视频流是否通、自动播放策略。"
+    }
+  ]
+}
