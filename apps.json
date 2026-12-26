@@ -121,14 +121,14 @@
     {
       "appname": "com.beijixing.ugstore",
       "display_name": "UGStore 应用商店",
-      "description": "第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新。点击「安装」/「更新」下载 UPK，再到应用中心「手动安装」。",
+      "description": "第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新。在商店设置填写 UGOS 管理员账号后，点击「安装 / 更新 / 卸载」直接在本机应用中心执行。",
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-26",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0008",
+      "upk_version": "0.1.0.0009",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0008.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0008.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0009.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0009.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0008：UGOS 管理员账号与密码改到商店设置里填写（右上角头像 → 商店设置，只需一次；保存在本机应用数据目录）；安装/更新/卸载直连本机应用中心执行。",
+      "post_install_note": "0009：商店设置新增「测试账号」按钮（保存前即可验证 UGOS 管理员账号，密码留空则用已保存密码）并优化设置界面；安装/更新/卸载仍由管理员账号直连本机应用中心执行。",
       "subtitle": "第三方应用商店"
     }
   ]
