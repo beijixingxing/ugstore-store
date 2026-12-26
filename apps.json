@@ -155,10 +155,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0025",
+      "upk_version": "0.1.0.0026",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0025.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0025.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0026.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0026.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -168,8 +168,9 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0025：亮色主题统一为扁平浅灰底——页面、顶栏与窗口标题栏同色 #F3F5F9，侧栏/卡片改白色面板，Hero 改浅色面板，修复亮色顶部与页面色彩不一致；暗色保持扁平深灰风格。",
+      "post_install_note": "0026：支持官方目录登记源——开发者首次通过 GitHub PR 登记应用源地址与应用 ID，审核合并后商店刷新自动拉取最新版本，后续更新无需重复提 PR。",
       "subtitle": "第三方应用商店"
     }
-  ]
+  ],
+  "sources": []
 }

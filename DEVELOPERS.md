@@ -1,0 +1,115 @@
+# UGStore 开发者接入说明
+
+UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式让自己的应用出现在商店里：
+
+1. **自定义目录源（无需审核）**：自己托管一份 `apps.json`，用户在「商店设置 → 自定义目录源」里添加该地址即可看到并安装。适合自用、测试或小范围分发。
+2. **官方目录收录（GitHub PR 审核一次）**：首次上架时在官方仓库 `apps.json` 的 `sources` 中登记你的应用源和应用 ID，提 PR 经审核合并后，所有用户默认可见；以后发新版只改你自己的 `apps.json`，商店刷新自动拉取，无需再提 PR。
+
+## 一、应用源（`apps.json`）格式
+
+应用源可以托管在任意公开可访问的 HTTPS 地址（GitHub raw、Gitee raw 或其他静态托管均可），顶层为：
+
+```json
+{ "apps": [ { "appname": "com.example.app", ... } ] }
+```
+
+当前商店支持的字段：
+
+| 字段 | 必填 | 说明 |
+|---|---|---|
+| `appname` | 是 | 应用 ID，必须与 UPK 内 `project.yaml` 的 `app_id` 完全一致 |
+| `display_name` | 建议 | 列表与详情展示名称 |
+| `upk_version` | 是 | 四段版本号 `x.y.z.构建号`（如 `1.0.0.0001`），更新判定只看它是否变大 |
+| `download_urls` | 是 | 按架构的 UPK 直链 `{"amd64": "...", "arm64": "..."}`；支持当前主机架构的包才会提供安装 |
+| `icon_url` | 建议 | 正方形 PNG 图标 HTTPS 直链，需公开可读 |
+| `category` | 可选 | 当前支持 `ai` / `network` / `utility` / `media`（其他值会归到 `utility`） |
+| `platforms` | 可选 | 可用架构列表，如 `["amd64", "arm64"]` |
+| `version` | 可选 | 展示用版本号 |
+| `description` | 可选 | 详情页描述 |
+| `subtitle` | 可选 | 卡片副标题（单行短句） |
+| `homepage_url` | 可选 | 应用主页 |
+| `updated_at` | 可选 | 最近更新日期 `YYYY-MM-DD` |
+| `service_port` | 可选 | 应用内部端口（用于运行状态/已安装探测） |
+| `post_install_note` | 可选 | 安装后的使用提示 |
+| `app_type` | 可选 | `native` / `docker` |
+| `gateway_probe` | 可选 | `{ "path": "/", "match": "<title>Example</title>" }`，无 `version.json` 的应用用于静态网关识别 |
+
+最小可安装示例：
+
+```json
+{
+  "apps": [
+    {
+      "appname": "com.example.app",
+      "display_name": "示例应用",
+      "description": "一句话简介",
+      "version": "1.0.0",
+      "upk_version": "1.0.0.0001",
+      "download_urls": {
+        "amd64": "https://example.com/upk/amd64_nasync_com.example.app_1.0.0.0001.upk",
+        "arm64": "https://example.com/upk/arm64_nasync_com.example.app_1.0.0.0001.upk"
+      },
+      "icon_url": "https://example.com/icons/example.png",
+      "category": "utility",
+      "platforms": ["amd64", "arm64"],
+      "service_port": 28200,
+      "app_type": "native",
+      "post_install_note": "安装完成后的提示"
+    }
+  ]
+}
+```
+
+## 二、官方目录收录（GitHub PR）
+
+首次上架时，在官方仓库根 `apps.json` 的 `sources` 数组中登记你的应用源：
+
+```json
+{
+  "apps": [ "...现有应用..." ],
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/<owner>/<repo>/main/apps.json",
+      "appnames": ["com.example.app"]
+    }
+  ]
+}
+```
+
+- `url`：你的 `apps.json` 的公开地址（优先 raw 链接，HTTPS）。
+- `appnames`：本次申请收录的应用 ID 白名单。商店只会导入这里列出的 `appname`，同一源里的其他条目会被忽略；要上架多个应用就都列出来（或分开提 PR）。
+- 商店会拒绝登记源覆盖官方 `apps` 中的同名应用。
+- 登记地址/应用 ID 变更或下架，需要再提 PR。
+
+### 提交步骤
+
+1. Fork 本仓库，在根 `apps.json` 的 `sources` 中添加上述登记项（修改一个应用条目即可，尽量不要改无关内容）。
+2. 按 `.github/pull_request_template.md` 填写信息并提交 PR。
+3. 维护者审核：确认 `appname` 与 UPK 的 `app_id` 一致、应用源可访问、下载链接与图标可用、有分发权、已做安装/升级/卸载自测。
+4. 审核通过合并后，商店刷新即可看到应用；之后发新版**不需要再提 PR**。
+
+### 版本更新（合并后无需 PR）
+
+1. 准备好新 UPK，`upk_version` 必须比上一版大（如 `1.0.0.0002`），UPK 文件名使用新版本号。
+2. 上传新包，更新你自己 `apps.json` 里的 `upk_version`、`version`、`download_urls` 等字段。
+3. 商店后台每 5 分钟刷新一次，用户也可点顶栏「刷新」立即拉取；刷新后新版本自动出现在更新中心。
+
+> 请保持应用源长期稳定可访问；源不可用时商店会记录日志并跳过该源，对应应用在源恢复前不会展示。改源地址或 appname 仍需 PR。
+
+## 三、开发要求与自测
+
+- 使用 ugcli 1.1.0.25 打包，`ugcli check` 通过；`app_id` 与 `project.yaml` 的 `app_id` 一致。
+- 更新必须保持同一 `appname`，发布新包使用新的四段版本号和文件名（下载地址缓存时间较长，不能覆盖同名文件）。
+- 下载链接按架构填写，至少提供当前用户设备的架构；不要填写带账号密码或内网不可达的地址。
+- 应用源与图标需公开可读；不要依赖登录态或 Cookie。
+- 遵守权限最小化，不携带凭据，不访问无关目录；确认你拥有应用的分发权。
+- 提交前请在 UGOS 设备上实测：安装、打开、停止/启动、升级、卸载；有参数的应用请确认应用中心「配置」入口正常。
+- 当前商店版本尚未强制校验 UPK 摘要与 `app_id` 匹配（后续版本补齐），因此审核会人工确认，请提供可信的 HTTPS 地址并避免随意外链跳转。
+
+## 四、常见问题
+
+- **商店里搜不到应用**：确认官方 `apps.json` 的 `sources` 已合并，且应用源的 `appname` 与登记白名单完全一致；点一下商店「刷新」。
+- **发了新版但不提示更新**：检查 `upk_version` 是否变大、下载地址是否更新为新文件名。
+- **安装按钮不可用**：当前设备的架构在 `download_urls` 中没有对应链接。
+- **登记源改了但没生效**：应用源缓存约 5 分钟，商店刷新周期也是 5 分钟；手动点「刷新」可立即拉取。
+- **源挂了应用消失**：恢复源地址可访问后重新刷新即可；不要频繁更换源地址。
