@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-26",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0005",
+      "upk_version": "0.1.0.0006",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0005.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0005.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0006.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0006.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0005：新增「卸载」功能——在应用设置填写 UGOS 访问令牌（绿联云客户端 → 个人中心 → 本地账号 → 访问与授权 → 访问令牌，勾选应用卸载权限）后可在已安装列表/详情页一键卸载；下载改为 fetch+blob，失败弹窗不再跳页；窗口切回自动刷新已安装状态。",
+      "post_install_note": "0006：所有已安装应用（含商店自身）均可卸载——在应用设置填写 UGOS 访问令牌（绿联云客户端 → 个人中心 → 本地账号 → 访问与授权 → 访问令牌，勾选应用卸载权限）后可在已安装列表/详情页一键卸载；商店自身卸载会关闭窗口并防请求中断。另：下载失败不再跳页；窗口切回自动刷新。",
       "subtitle": "第三方应用商店"
     }
   ]
