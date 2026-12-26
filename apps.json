@@ -9,8 +9,8 @@
       "version": "0.1.0",
       "upk_version": "0.1.0.0019",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.caddyproxy_0.1.0.0019.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.caddyproxy_0.1.0.0019.upk"
+        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/amd64_nasync_com.beijixing.caddyproxy_0.1.0.0019.upk",
+        "arm64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/arm64_nasync_com.beijixing.caddyproxy_0.1.0.0019.upk"
       },
       "service_port": 28191,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/caddyproxy.png",
@@ -32,7 +32,7 @@
       "version": "0.1.0",
       "upk_version": "0.1.0.0005",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.zcode_0.1.0.0005.upk"
+        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/amd64_nasync_com.beijixing.zcode_0.1.0.0005.upk"
       },
       "service_port": 28192,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/zcode.png",
@@ -53,7 +53,7 @@
       "version": "1.0.0",
       "upk_version": "1.0.0.0025",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0025.upk"
+        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/amd64_nasync_com.beijixing.sillytavern_1.0.0.0025.upk"
       },
       "service_port": 28080,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/sillytavern.png",
@@ -74,7 +74,7 @@
       "version": "0.9.1",
       "upk_version": "0.9.1.0012",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.weknora_0.9.1.0012.upk"
+        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/amd64_nasync_com.beijixing.weknora_0.9.1.0012.upk"
       },
       "service_port": 28194,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/weknora-brand.png",
@@ -95,8 +95,8 @@
       "version": "0.1.0",
       "upk_version": "0.1.0.0001",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.shorts_0.1.0.0001.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.shorts_0.1.0.0001.upk"
+        "amd64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/amd64_nasync_com.beijixing.shorts_0.1.0.0001.upk",
+        "arm64": "https://github.com/beijixingxing/ugstore-store/releases/download/store-0003/arm64_nasync_com.beijixing.shorts_0.1.0.0001.upk"
       },
       "service_port": 28199,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/shorts.png",
