@@ -127,14 +127,16 @@
       "version": "0.1.0",
       "upk_version": "0.1.0.0004",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0004.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0004.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0004.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
       "download_count": 0,
       "category": "utility",
       "platforms": [
-        "amd64"
+        "amd64",
+        "arm64"
       ],
       "post_install_note": "0004：已安装状态改由本机网关探测（不依赖扫描包目录）；只展示商店目录里的应用（去掉内置目录与「未上架」）；已安装应用正确显示「已安装 / 更新」。",
       "subtitle": "第三方应用商店"
