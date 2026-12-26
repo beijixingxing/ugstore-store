@@ -123,12 +123,12 @@
       "display_name": "UGStore 应用商店",
       "description": "第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新。在商店设置填写 UGOS 管理员账号后，点击「安装 / 更新 / 卸载」直接在本机应用中心执行。",
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0010",
+      "upk_version": "0.1.0.0011",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0010.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0010.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0011.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0011.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0010：整体界面优化（导航 / 发现页 / 应用卡片 / 已安装与更新列表 / 详情页 / 弹窗）；顶栏和更新中心新增可见「刷新」按钮，可立即重拉商店目录并刷新已安装状态；商店目录源默认只拉 GitHub；商店设置保留「测试账号」按钮（保存前验证 UGOS 管理员账号）。安装/更新/卸载仍由管理员账号直连本机应用中心执行。",
+      "post_install_note": "0011：参考同类商城重排布局——左侧固定导航（发现 / 应用库 / 已安装 / 更新中心 + 分类计数 + 管理员账号状态入口）、顶栏（页面标题 / 搜索 / 刷新 / 菜单）、紧凑 Hero + 首页概览卡片（已安装 / 可更新 / 目录应用）、应用库按分类浏览；保留顶栏与更新中心刷新按钮、商店设置「测试账号」。",
       "subtitle": "第三方应用商店"
     }
   ]
