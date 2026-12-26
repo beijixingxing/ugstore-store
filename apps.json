@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0016",
+      "upk_version": "0.1.0.0017",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0016.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0016.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0017.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0017.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0016：刷新成功提示改为简洁的「刷新成功」并显示在页面顶部（不再出现在底部）；清理关于页与产品文案；保留原地安装/更新不跳详情、独立关于页、自定义目录源、无目录精选首页。",
+      "post_install_note": "0017：新增下载次数（卡片与详情显示；目录下载量 + 本机安装计数）；应用库支持排序（默认/下载次数/名称/更新时间）与隐藏已安装；更新中心支持「全部更新」；已安装应用的按钮改为「打开」（卡片、列表、详情均可打开，详情增加可点击官网链接）。",
       "subtitle": "第三方应用商店"
     }
   ]
