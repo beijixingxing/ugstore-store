@@ -98,7 +98,7 @@
       "appname": "com.beijixing.shorts",
       "display_name": "刷刷",
       "description": "开发测试源·0001 链路验证版：像刷抖音一样刷 NAS 本地短视频。全屏竖滑、连播预加载、按作者和分类打散不重复；推荐算法、多用户与管理后台开发中。安装后在应用中心「配置」里选择视频文件夹。",
-      "homepage_url": "https://ugapps.beijixing.chat",
+      "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-26",
       "version": "0.1.0",
       "upk_version": "0.1.0.0001",
@@ -125,10 +125,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0020",
+      "upk_version": "0.1.0.0021",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0020.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0020.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0021.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0021.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -138,7 +138,7 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0020：关于页移除无法打开的 ugapps.beijixing.chat 链接，仅保留商店源仓库链接；应用元数据官网链接改为商店源仓库。",
+      "post_install_note": "0021：界面不再露出 ugapps 域名——首页数据源行只显示「商店目录源 · 更新时间」，详情页官网若指向旧域名则隐藏；应用卡片/详情/关于页/设置弹窗均只展示用户需要的目录与版本信息。",
       "subtitle": "第三方应用商店"
     }
   ]
