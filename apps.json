@@ -21,7 +21,8 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0019：第一批修复（凭据保存回滚、导入清空、损坏 JSON 隔离、Caddy 启停锁/孤儿清理、HTTPS 转义、管理端口保存与热切换、轮询覆盖输入、临时文件 600）。安装后关闭窗口重开。"
+      "post_install_note": "0019：第一批修复（凭据保存回滚、导入清空、损坏 JSON 隔离、Caddy 启停锁/孤儿清理、HTTPS 转义、管理端口保存与热切换、轮询覆盖输入、临时文件 600）。安装后关闭窗口重开。",
+      "subtitle": "macOS 风格 · 52 个 DNS 提供商"
     },
     {
       "appname": "com.beijixing.zcode",
@@ -42,7 +43,8 @@
       "platforms": [
         "amd64"
       ],
-      "post_install_note": "打开「ZCode 工作台」→ 应用内登录 Z.AI；CN 账号的套餐查询已指向 bigmodel.cn。若仍提示查询失败，点「配置」添加 OpenAI 兼容 provider（deepseek-flash）或使用有套餐的账号。"
+      "post_install_note": "打开「ZCode 工作台」→ 应用内登录 Z.AI；CN 账号的套餐查询已指向 bigmodel.cn。若仍提示查询失败，点「配置」添加 OpenAI 兼容 provider（deepseek-flash）或使用有套餐的账号。",
+      "subtitle": "完整 Web 工作台"
     },
     {
       "appname": "com.beijixing.sillytavern",
@@ -63,7 +65,12 @@
       "platforms": [
         "amd64"
       ],
-      "post_install_note": "0025：修复第三方扩展加载（三项）——① 填了出网代理但未启用（clone 必失败）② 扩展核心脚本相对引用在 /api/ug 前缀下 404 ③ module 脚本 src 改写时机过晚导致扩展 404。现核心脚本与扩展代码可免认证读取（聊天/角色/密钥仍受保护）。含 0022-0024 全部安全加固。设置三项：数据目录/启用多用户(填true)/出网代理。多用户=窗口登录，首开初始化管理员。dev 源，仅测试。"
+      "post_install_note": "0025：修复第三方扩展加载（三项）——① 填了出网代理但未启用（clone 必失败）② 扩展核心脚本相对引用在 /api/ug 前缀下 404 ③ module 脚本 src 改写时机过晚导致扩展 404。现核心脚本与扩展代码可免认证读取（聊天/角色/密钥仍受保护）。含 0022-0024 全部安全加固。设置三项：数据目录/启用多用户(填true)/出网代理。多用户=窗口登录，首开初始化管理员。dev 源，仅测试。",
+      "subtitle": "AI 角色扮演 聊天",
+      "gateway_probe": {
+        "path": "/",
+        "match": "<title>SillyTavern</title>"
+      }
     },
     {
       "appname": "com.beijixing.weknora",
@@ -84,7 +91,8 @@
       "platforms": [
         "amd64"
       ],
-      "post_install_note": "0012：桌面窗口顶部的红绿灯/窗口按钮现在落在一条独立的标题条里，不再压在页面和侧栏上（侧栏折叠时红绿灯被侧栏分隔线切开的问题已修复）；标题条颜色跟随明暗主题。0011 的点击修复保留：侧栏、页头按钮、登录页右上角、抽屉关闭按钮都能点。升级后请关闭并重新打开应用窗口。直接用浏览器打开（10023/10024 或绑定域名）不受影响。应用图标/侧栏 logo 为 WeKnora 官方标识；安装后首次打开 /api/ 登录页，直接注册首个本地账号；首个账号注册成功后会立即关闭公开注册，并自动提升为 system admin。⚠ 10023/10024 直连端口仍不校验 UGOS 登录，首个注册成功前存在窗口，请安装后尽快完成注册。首注册被他人占用不会造成数据损失（全新安装为空），直接重装或清空 @appdata 数据重新初始化即可；不依赖删除用户接口。首次登录后再配置 Ollama/云端模型。"
+      "post_install_note": "0012：桌面窗口顶部的红绿灯/窗口按钮现在落在一条独立的标题条里，不再压在页面和侧栏上（侧栏折叠时红绿灯被侧栏分隔线切开的问题已修复）；标题条颜色跟随明暗主题。0011 的点击修复保留：侧栏、页头按钮、登录页右上角、抽屉关闭按钮都能点。升级后请关闭并重新打开应用窗口。直接用浏览器打开（10023/10024 或绑定域名）不受影响。应用图标/侧栏 logo 为 WeKnora 官方标识；安装后首次打开 /api/ 登录页，直接注册首个本地账号；首个账号注册成功后会立即关闭公开注册，并自动提升为 system admin。⚠ 10023/10024 直连端口仍不校验 UGOS 登录，首个注册成功前存在窗口，请安装后尽快完成注册。首注册被他人占用不会造成数据损失（全新安装为空），直接重装或清空 @appdata 数据重新初始化即可；不依赖删除用户接口。首次登录后再配置 Ollama/云端模型。",
+      "subtitle": "本地知识库 · RAG 问答"
     },
     {
       "appname": "com.beijixing.shorts",
@@ -107,7 +115,8 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0001 链路验证版：安装后在应用中心「配置」里把「视频文件夹 1」选成你的短视频目录（可再填 2、3），然后「停止 → 启动」一次。打开后点左上角「诊断」可查看目录是否可读、视频流是否通、自动播放策略。"
+      "post_install_note": "0001 链路验证版：安装后在应用中心「配置」里把「视频文件夹 1」选成你的短视频目录（可再填 2、3），然后「停止 → 启动」一次。打开后点左上角「诊断」可查看目录是否可读、视频流是否通、自动播放策略。",
+      "subtitle": "本地短视频"
     },
     {
       "appname": "com.beijixing.ugstore",
@@ -116,9 +125,9 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-26",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0003",
+      "upk_version": "0.1.0.0004",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0003.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0004.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore.png",
@@ -127,7 +136,8 @@
       "platforms": [
         "amd64"
       ],
-      "post_install_note": "0003：按钮改「安装/更新/已安装」并真实下载 UPK；目录源改 GitHub 优先。"
+      "post_install_note": "0004：已安装状态改由本机网关探测（不依赖扫描包目录）；只展示商店目录里的应用（去掉内置目录与「未上架」）；已安装应用正确显示「已安装 / 更新」。",
+      "subtitle": "第三方应用商店"
     }
   ]
 }
