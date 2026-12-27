@@ -318,9 +318,9 @@
       "homepage_url": "https://github.com/SillyTavern/SillyTavern",
       "updated_at": "2026-12-27",
       "version": "1.0.0",
-      "upk_version": "1.0.0.0026",
+      "upk_version": "1.0.0.0027",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0026.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0027.upk"
       },
       "service_port": 28080,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/sillytavern.png",
@@ -330,7 +330,7 @@
       "platforms": [
         "amd64"
       ],
-      "post_install_note": "0026：多用户改用 SillyTavern 原生账号——平时单人打开即用；管理员在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据；旧版升级自动保留原有账号与数据。应用设置：数据目录 / 出网代理。",
+      "post_install_note": "0027：新增版本识别，商店可识别已安装版本并提示后续更新；多用户使用 SillyTavern 原生账号——平时单人打开即用，管理员在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据。从旧版升级请在详情页点「重新安装」一次，旧账号与数据自动迁移保留。应用设置：数据目录 / 出网代理。",
       "subtitle": "AI 角色扮演 聊天",
       "gateway_probe": {
         "path": "/",
@@ -340,11 +340,11 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0026.upk",
-          "file_name": "amd64_nasync_com.beijixing.sillytavern_1.0.0.0026.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0027.upk",
+          "file_name": "amd64_nasync_com.beijixing.sillytavern_1.0.0.0027.upk",
           "label": "amd64 安装包",
-          "size": 149081861,
-          "sha256": "cfc63d82d8e5b9ee59fe8afc5c9c8e4dc38cc99eaf8189d85debc5cd3b01931a"
+          "size": 149081465,
+          "sha256": "67d74bbe72ff2ecce3abfac02f7a4b6d372cd18f66a045658a31553da586eea4"
         }
       ]
     }
