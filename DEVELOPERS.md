@@ -22,8 +22,9 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 | `upk_version` | 是 | 四段版本号 `x.y.z.构建号`（如 `1.0.0.0001`），更新判定只看它是否变大 |
 | `assets` | 是（安装校验） | UPK 资产数组；每项含 `kind: "upk"`、`platform`、`url`、`sha256`（64 位小写 hex），可选 `file_name`/`label`/`size`。0030 起商店优先使用 `assets`，缺失摘要会拒绝安装 |
 | `download_urls` | 兼容保留 | 按架构的 UPK 直链 `{"amd64": "...", "arm64": "..."}`；仅当条目没有 `assets` 时使用（旧版客户端兼容），新条目请同时填写 |
+| `download_url` | 可选 | 不分架构的单一下载直链；在没有 `assets` 且当前架构无 `download_urls` 时兜底（无摘要仍会被安装校验拒绝） |
 | `icon_url` | 建议 | 正方形 PNG 图标 HTTPS 直链，需公开可读 |
-| `category` | 可选 | 当前支持 `ai` / `network` / `utility` / `media`（其他值会归到 `utility`） |
+| `category` | 可选 | 支持 `ai` / `network` / `utility` / `media` / `automation` / `download` / `content` / `system` / `browser` / `game`（其他值会归到 `utility`） |
 | `platforms` | 可选 | 可用架构列表，如 `["amd64", "arm64"]` |
 | `version` | 可选 | 展示用版本号 |
 | `description` | 可选 | 详情页描述 |
@@ -31,7 +32,9 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 | `homepage_url` | 可选 | 应用主页 |
 | `updated_at` | 可选 | 最近更新日期 `YYYY-MM-DD` |
 | `service_port` | 可选 | 应用内部端口（用于运行状态/已安装探测） |
-| `post_install_note` | 可选 | 安装后的使用提示 |
+| `post_install_note` | 可选 | 安装后的使用提示（详情页无 `release_notes` 时也作为说明展示） |
+| `release_notes` | 可选 | 本版更新日志，独立于安装提示 |
+| `build_source` | 可选 | `ci` / `manual`；`ci` 会在详情显示「自动构建」 |
 | `app_type` | 可选 | `native` / `docker` |
 | `gateway_probe` | 可选 | `{ "path": "/", "match": "<title>Example</title>" }`，无 `version.json` 的应用用于静态网关识别 |
 
