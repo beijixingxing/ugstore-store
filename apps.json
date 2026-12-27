@@ -310,6 +310,43 @@
           "sha256": "c6daa7d33d0d04a79cb9c19338b54a561cce9ef6a9bfebd1bdeb5dda059a0650"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.sillytavern",
+      "display_name": "SillyTavern",
+      "description": "SillyTavern 1.19.1 原生应用。角色卡、世界书、预设、扩展、中文界面；数据保存在 NAS。多用户使用 SillyTavern 原生账号：平时单人打开即用，管理员可在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据。支持扩展出网代理与 GitHub 镜像。",
+      "homepage_url": "https://github.com/SillyTavern/SillyTavern",
+      "updated_at": "2026-12-27",
+      "version": "1.0.0",
+      "upk_version": "1.0.0.0026",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0026.upk"
+      },
+      "service_port": 28080,
+      "icon_url": "https://ugapps.beijixing.chat/dev/icons/sillytavern.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "ai",
+      "platforms": [
+        "amd64"
+      ],
+      "post_install_note": "0026：多用户改用 SillyTavern 原生账号——平时单人打开即用；管理员在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据；旧版升级自动保留原有账号与数据。应用设置：数据目录 / 出网代理。",
+      "subtitle": "AI 角色扮演 聊天",
+      "gateway_probe": {
+        "path": "/",
+        "match": "<title>SillyTavern</title>"
+      },
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0026.upk",
+          "file_name": "amd64_nasync_com.beijixing.sillytavern_1.0.0.0026.upk",
+          "label": "amd64 安装包",
+          "size": 149081861,
+          "sha256": "cfc63d82d8e5b9ee59fe8afc5c9c8e4dc38cc99eaf8189d85debc5cd3b01931a"
+        }
+      ]
     }
   ],
   "sources": []
