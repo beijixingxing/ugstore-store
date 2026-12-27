@@ -35,6 +35,7 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 | `post_install_note` | 可选 | 安装后的使用提示（详情页无 `release_notes` 时也作为说明展示） |
 | `release_notes` | 可选 | 本版更新日志，独立于安装提示 |
 | `build_source` | 可选 | `ci` / `manual`；`ci` 会在详情显示「自动构建」 |
+| `install_params` | 可选 | 安装前参数表单：`[{"key":"COMIC_DIR","name":"漫画库","description":"选择 comics 目录"}]`。仅支持单行字符串/路径参数（由包内 `project.yaml` parameters 决定类型），首次安装时收集并作为 `parameters` 传给 App Center；更新复用旧值。 |
 | `app_type` | 可选 | `native` / `docker` |
 | `gateway_probe` | 可选 | `{ "path": "/", "match": "<title>Example</title>" }`，无 `version.json` 的应用用于静态网关识别 |
 
