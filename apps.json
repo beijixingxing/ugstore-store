@@ -347,6 +347,50 @@
           "sha256": "67d74bbe72ff2ecce3abfac02f7a4b6d372cd18f66a045658a31553da586eea4"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.tangmaolab",
+      "display_name": "爪爪岛",
+      "description": "面向亲子编程学习的开源 3D 海岛算术游戏：和宠物一起探险、练算术，包含纸艺工坊、伙伴对战、深海秘境与精灵王国等玩法；支持家长后台、每日游玩时长设置和语音朗读。桌面内窗口直接打开，进度保存在本机浏览器中。非官方 UGOS 打包版（PolyForm 非商业许可）。",
+      "homepage_url": "https://github.com/spw945-netizen/Tangmao-lab",
+      "updated_at": "2026-12-27",
+      "version": "0.12.0",
+      "upk_version": "0.12.0.0002",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.tangmaolab_0.12.0.0002.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.tangmaolab_0.12.0.0002.upk"
+      },
+      "service_port": 28203,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/tangmaolab.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "game",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "安装后在 UGOS 桌面点击图标即可打开（桌面内窗口，无需浏览器）。游戏进度保存在本机浏览器 localStorage 中，换浏览器或清缓存会从头开始。无需任何配置项。",
+      "subtitle": "亲子算术 3D 海岛游戏",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.tangmaolab_0.12.0.0002.upk",
+          "file_name": "amd64_nasync_com.beijixing.tangmaolab_0.12.0.0002.upk",
+          "label": "amd64 安装包",
+          "size": 3591744,
+          "sha256": "b2e2f3e778b3c3d9fc754a4909de50afa95a5e5a558306b729ac5b1273557773"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.tangmaolab_0.12.0.0002.upk",
+          "file_name": "arm64_nasync_com.beijixing.tangmaolab_0.12.0.0002.upk",
+          "label": "arm64 安装包",
+          "size": 3253728,
+          "sha256": "b82e3165714fae24528c950b5eb726e6b843c02757f16e3c60274101baba63c9"
+        }
+      ]
     }
   ],
   "sources": []
