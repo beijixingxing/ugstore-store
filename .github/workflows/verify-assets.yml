@@ -1,0 +1,35 @@
+name: Verify catalog assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: "Optional appname (e.g. com.beijixing.ugstore); empty = all apps"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-catalog-assets
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Download and verify UPK size + SHA-256
+        env:
+          APP_NAME: ${{ inputs.app }}
+        run: |
+          args=(--check-remote --check-assets)
+          if [ -n "$APP_NAME" ]; then
+            args+=(--app "$APP_NAME")
+          fi
+          python3 scripts/validate_catalog.py apps.json "${args[@]}"

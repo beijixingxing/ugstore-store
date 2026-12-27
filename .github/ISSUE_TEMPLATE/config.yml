@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 开发者接入与上架流程
+    url: https://github.com/beijixingxing/ugstore-store/blob/main/DEVELOPERS.md
+    about: 初次上架/更新登记请按流程发起 Pull Request
+  - name: 安全漏洞报告
+    url: https://github.com/beijixingxing/ugstore-store/security/advisories/new
+    about: 请勿公开披露安全问题
