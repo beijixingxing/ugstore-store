@@ -94,11 +94,11 @@
       "description": "聚合搜索与下载多平台音乐（网易云、QQ、酷狗、酷我、咪咕、汽水等），网页里试听、下载无损与歌词，也支持把 NAS 上已有音乐建成本地音乐库。首次打开自动完成初始化，直接在窗口里使用，无需在浏览器另行登录。",
       "homepage_url": "https://github.com/guohuiyuan/go-music-dl",
       "updated_at": "2026-12-27",
-      "version": "1.1.12",
-      "upk_version": "1.1.12.0004",
+      "version": "1.1.13",
+      "upk_version": "1.1.13.0005",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk"
       },
       "service_port": 28195,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/gomusicdl.png",
@@ -115,20 +115,20 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk",
-          "file_name": "amd64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
+          "file_name": "amd64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
           "label": "amd64 安装包",
-          "size": 15230076,
-          "sha256": "a6ad79ae63294334b866c48de56f31b2ae613d892f990d796970e194024f7d0c"
+          "size": 15230988,
+          "sha256": "35a4756287c6783f11dec974c318afeeb9182ef18eb0b5086822305443283af0"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk",
-          "file_name": "arm64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
+          "file_name": "arm64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
           "label": "arm64 安装包",
-          "size": 13261405,
-          "sha256": "c533e9e0ff4f77a08d690bd165e0d18b1d7a20ee2b3d36216ea3b832e16637ff"
+          "size": 13257567,
+          "sha256": "ba62a5a79ea5a865f570d058c3af95db6c30e875b380f861cc47b3b975f06bc8"
         }
       ]
     },
