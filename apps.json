@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0032",
+      "upk_version": "0.1.0.0033",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0032.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0032.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0033.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0033.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore-0028.png",
@@ -288,26 +288,26 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0032：目录协议增强——支持 10 类分类（侧栏/下拉动态分类）、release_notes/build_source/version/app_type/download_url；详情页去重并隐藏端口；自定义源支持 GitHub/Gitee blob 自动转 raw、并发拉取，目录条目去重/文本裁剪。",
+      "post_install_note": "0033：App Center API 集成——已安装/版本探测优先使用 app/list（覆盖停止应用、Docker 与无 version.json 应用），失败回退网关探测；新增 install_params 安装前参数表单，首次安装收集并随 inst/manual parameters 传给应用中心。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0032.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0032.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0033.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0033.upk",
           "label": "amd64 安装包",
-          "size": 3591768,
-          "sha256": "c65ddfb0eaa1da107f6b1869778efb152a73e7177cb2d9d1eb2623bfa052f217"
+          "size": 3617537,
+          "sha256": "f62f6e0ef9562769bab555441e9c20e304aa799e2c4c7e65d5c3b46b3d40f758"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0032.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0032.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0033.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0033.upk",
           "label": "arm64 安装包",
-          "size": 3190724,
-          "sha256": "c6daa7d33d0d04a79cb9c19338b54a561cce9ef6a9bfebd1bdeb5dda059a0650"
+          "size": 3214312,
+          "sha256": "00a938632ea1d0a1c95326d7bc885652dc3f43b6468404d937b7c48be58d3934"
         }
       ]
     },
