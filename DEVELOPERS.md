@@ -2,7 +2,7 @@
 
 UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式让自己的应用出现在商店里：
 
-1. **自定义目录源（无需审核）**：自己托管一份 `apps.json`，用户在「商店设置 → 自定义目录源」里添加该地址即可看到并安装。适合自用、测试或小范围分发。
+1. **自定义目录源（无需审核）**：自己托管一份 `apps.json`，用户在「设置 → 自定义目录源」里添加该地址即可看到并安装。适合自用、测试或小范围分发。
 2. **官方目录收录（GitHub PR 审核一次）**：首次上架时在官方仓库 `apps.json` 的 `sources` 中登记你的应用源和应用 ID，提 PR 经审核合并后，所有用户默认可见；以后发新版只改你自己的 `apps.json`，商店刷新自动拉取，无需再提 PR。
 
 ## 一、应用源（`apps.json`）格式
@@ -20,7 +20,8 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 | `appname` | 是 | 应用 ID，必须与 UPK 内 `project.yaml` 的 `app_id` 完全一致 |
 | `display_name` | 建议 | 列表与详情展示名称 |
 | `upk_version` | 是 | 四段版本号 `x.y.z.构建号`（如 `1.0.0.0001`），更新判定只看它是否变大 |
-| `download_urls` | 是 | 按架构的 UPK 直链 `{"amd64": "...", "arm64": "..."}`；支持当前主机架构的包才会提供安装 |
+| `assets` | 是（安装校验） | UPK 资产数组；每项含 `kind: "upk"`、`platform`、`url`、`sha256`（64 位小写 hex），可选 `file_name`/`label`/`size`。0030 起商店优先使用 `assets`，缺失摘要会拒绝安装 |
+| `download_urls` | 兼容保留 | 按架构的 UPK 直链 `{"amd64": "...", "arm64": "..."}`；仅当条目没有 `assets` 时使用（旧版客户端兼容），新条目请同时填写 |
 | `icon_url` | 建议 | 正方形 PNG 图标 HTTPS 直链，需公开可读 |
 | `category` | 可选 | 当前支持 `ai` / `network` / `utility` / `media`（其他值会归到 `utility`） |
 | `platforms` | 可选 | 可用架构列表，如 `["amd64", "arm64"]` |
@@ -34,7 +35,7 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 | `app_type` | 可选 | `native` / `docker` |
 | `gateway_probe` | 可选 | `{ "path": "/", "match": "<title>Example</title>" }`，无 `version.json` 的应用用于静态网关识别 |
 
-最小可安装示例：
+最小可安装示例（0030 起每个架构必须登记正确的 SHA-256）：
 
 ```json
 {
@@ -49,6 +50,26 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
         "amd64": "https://example.com/upk/amd64_nasync_com.example.app_1.0.0.0001.upk",
         "arm64": "https://example.com/upk/arm64_nasync_com.example.app_1.0.0.0001.upk"
       },
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://example.com/upk/amd64_nasync_com.example.app_1.0.0.0001.upk",
+          "file_name": "amd64_nasync_com.example.app_1.0.0.0001.upk",
+          "label": "amd64 安装包",
+          "size": 12345678,
+          "sha256": "<64位小写hex>"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://example.com/upk/arm64_nasync_com.example.app_1.0.0.0001.upk",
+          "file_name": "arm64_nasync_com.example.app_1.0.0.0001.upk",
+          "label": "arm64 安装包",
+          "size": 12345678,
+          "sha256": "<64位小写hex>"
+        }
+      ],
       "icon_url": "https://example.com/icons/example.png",
       "category": "utility",
       "platforms": ["amd64", "arm64"],
@@ -59,6 +80,8 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
   ]
 }
 ```
+
+> 计算摘要：`sha256sum <upk文件>`。不同架构的包必须使用各自的真实摘要；摘要不匹配、缺少摘要或上传响应的应用 ID 与 `appname` 不一致时，商店都会拒绝安装。
 
 ## 二、官方目录收录（GitHub PR）
 
@@ -91,7 +114,7 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 ### 版本更新（合并后无需 PR）
 
 1. 准备好新 UPK，`upk_version` 必须比上一版大（如 `1.0.0.0002`），UPK 文件名使用新版本号。
-2. 上传新包，更新你自己 `apps.json` 里的 `upk_version`、`version`、`download_urls` 等字段。
+2. 上传新包，更新你自己 `apps.json` 里的 `upk_version`、`version`、`download_urls` 与 `assets`（更新 URL、`size`、`sha256`）。
 3. 商店后台每 5 分钟刷新一次，用户也可点顶栏「刷新」立即拉取；刷新后新版本自动出现在更新中心。
 
 > 请保持应用源长期稳定可访问；源不可用时商店会记录日志并跳过该源，对应应用在源恢复前不会展示。改源地址或 appname 仍需 PR。
@@ -104,12 +127,14 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 - 应用源与图标需公开可读；不要依赖登录态或 Cookie。
 - 遵守权限最小化，不携带凭据，不访问无关目录；确认你拥有应用的分发权。
 - 提交前请在 UGOS 设备上实测：安装、打开、停止/启动、升级、卸载；有参数的应用请确认应用中心「配置」入口正常。
-- 当前商店版本尚未强制校验 UPK 摘要与 `app_id` 匹配（后续版本补齐），因此审核会人工确认，请提供可信的 HTTPS 地址并避免随意外链跳转。
+- 0030 起商店会强制校验 `assets[].sha256`、`size`（如填写）以及上传响应中的 `app_id` 与 `appname` 一致；请务必登记真实摘要，审核也会人工核对。
 
 ## 四、常见问题
 
 - **商店里搜不到应用**：确认官方 `apps.json` 的 `sources` 已合并，且应用源的 `appname` 与登记白名单完全一致；点一下商店「刷新」。
 - **发了新版但不提示更新**：检查 `upk_version` 是否变大、下载地址是否更新为新文件名。
-- **安装按钮不可用**：当前设备的架构在 `download_urls` 中没有对应链接。
+- **安装按钮不可用**：当前设备的架构在 `assets` / `download_urls` 中没有对应链接。
+- **报「无法验证来源且未登记 SHA-256 摘要」**：为对应架构补充 `assets[].sha256`（64 位小写 hex）。
+- **报「摘要不匹配」或「安装包与应用不匹配」**：核对摘要是否对应新包，且 UPK 内 `app_id` 与 `appname` 完全一致。
 - **登记源改了但没生效**：应用源缓存约 5 分钟，商店刷新周期也是 5 分钟；手动点「刷新」可立即拉取。
 - **源挂了应用消失**：恢复源地址可访问后重新刷新即可；不要频繁更换源地址。
