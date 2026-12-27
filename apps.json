@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0036",
+      "upk_version": "0.1.0.0037",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0036.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0037.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0037.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore-0028.png",
@@ -288,26 +288,26 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0036：修复安装/更新状态与进度：新增 /api/ops 阶段进度（下载百分比、上传分片、等待应用中心完成），详情页与卡片在安装/更新期间同步显示进度和「安装中/正在更新」状态；修正更新时把旧的未知版本误判为成功的轮询逻辑；已安装版本识别增加 App Center app/info localVersion 兜底（修复无 version.json 应用的版本/更新识别）。",
+      "post_install_note": "0037：修复大安装包下载过慢：应用包下载强制走 HTTP/1.1（避开公网 CDN 对 Go HTTP/2 的限速，实测提升约 6-10 倍），安装请求超时由 8 分钟放宽到 15 分钟；保留 0036 的安装进度与状态一致性修复。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0037.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0037.upk",
           "label": "amd64 安装包",
-          "size": 3629266,
-          "sha256": "6df2339d55ebeabed1c87fdfd164af3533101efb60969f61324b1ca090d6d337"
+          "size": 3629180,
+          "sha256": "4797e872ff66b8f5946ecf26b829d8bdb380f0fb0b10a84182377a5771d9055c"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0037.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0037.upk",
           "label": "arm64 安装包",
-          "size": 3223643,
-          "sha256": "8e65e06083829da1d01fb6858df701b467c581f55e9cfe02da5eeb038203a5c4"
+          "size": 3223801,
+          "sha256": "c8d2b41162b3282dea85126c1d6ac40ea58f4f44e482511b00dacaaae8884eac"
         }
       ]
     },
