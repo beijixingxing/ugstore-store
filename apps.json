@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-27",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0035",
+      "upk_version": "0.1.0.0036",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0035.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0035.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0036.upk"
       },
       "service_port": 28198,
       "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore-0028.png",
@@ -288,26 +288,26 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0035：移除「重新安装」按钮及后端未知版本重装特例（已安装应用统一走打开/更新流程；App Center app/list 已能提供已安装版本）；保留 0034 的来源信任、设置草稿保存、返回来源视图、可访问性、图标回退与目录 CI 校验。",
+      "post_install_note": "0036：修复安装/更新状态与进度：新增 /api/ops 阶段进度（下载百分比、上传分片、等待应用中心完成），详情页与卡片在安装/更新期间同步显示进度和「安装中/正在更新」状态；修正更新时把旧的未知版本误判为成功的轮询逻辑；已安装版本识别增加 App Center app/info localVersion 兜底（修复无 version.json 应用的版本/更新识别）。保留 0035 移除重新安装后的流程。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0035.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0035.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
           "label": "amd64 安装包",
-          "size": 3619434,
-          "sha256": "60227fd321f810a1bfe2375154fcf00e744c7c379e9de0011d2adcf937888f78"
+          "size": 3629266,
+          "sha256": "6df2339d55ebeabed1c87fdfd164af3533101efb60969f61324b1ca090d6d337"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0035.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0035.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0036.upk",
           "label": "arm64 安装包",
-          "size": 3216003,
-          "sha256": "165109674146c95166361823f01e77da27e563e38e4255f0b61d6bbe46b2064d"
+          "size": 3223643,
+          "sha256": "8e65e06083829da1d01fb6858df701b467c581f55e9cfe02da5eeb038203a5c4"
         }
       ]
     },
@@ -330,7 +330,7 @@
       "platforms": [
         "amd64"
       ],
-      "post_install_note": "0027：新增版本识别，商店可识别已安装版本并提示后续更新；多用户使用 SillyTavern 原生账号——平时单人打开即用，管理员在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据。从旧版升级请在详情页点「重新安装」一次，旧账号与数据自动迁移保留。应用设置：数据目录 / 出网代理。",
+      "post_install_note": "0027：新增版本识别，商店可识别已安装版本并提示后续更新；多用户使用 SillyTavern 原生账号——平时单人打开即用，管理员在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据。从旧版升级请直接在商店更新中心或详情页点「更新」（旧账号与数据自动迁移保留）；若未显示更新可在应用中心「应用管理」手动升级。应用设置：数据目录 / 出网代理。",
       "subtitle": "AI 角色扮演 聊天",
       "gateway_probe": {
         "path": "/",
