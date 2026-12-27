@@ -13,7 +13,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk"
       },
       "service_port": 28202,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/suwayomi.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/suwayomi.png",
       "download_count": 0,
       "app_type": "native",
       "category": "media",
@@ -57,7 +57,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.fluxor_2.2.1.0005.upk"
       },
       "service_port": 28310,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/fluxor.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/fluxor.png",
       "download_count": 0,
       "app_type": "docker",
       "category": "network",
@@ -101,7 +101,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.12.0004.upk"
       },
       "service_port": 28195,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/gomusicdl.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/gomusicdl.png",
       "download_count": 0,
       "app_type": "native",
       "category": "media",
@@ -145,7 +145,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.komga_1.30.3.0015.upk"
       },
       "service_port": 29090,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/komga.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/komga.png",
       "download_count": 0,
       "app_type": "native",
       "category": "media",
@@ -193,7 +193,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.clubcheckin_0.1.0.0044.upk"
       },
       "service_port": 28180,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/clubcheckin.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/clubcheckin.png",
       "download_count": 0,
       "app_type": "native",
       "category": "utility",
@@ -237,7 +237,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.litevideo_1.1.8.0003.upk"
       },
       "service_port": 28201,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/litevideo.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/litevideo.png",
       "download_count": 0,
       "app_type": "native",
       "category": "media",
@@ -281,7 +281,7 @@
         "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0037.upk"
       },
       "service_port": 28198,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/ugstore-0028.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
       "download_count": 0,
       "category": "utility",
       "platforms": [
@@ -323,7 +323,7 @@
         "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0027.upk"
       },
       "service_port": 28080,
-      "icon_url": "https://ugapps.beijixing.chat/dev/icons/sillytavern.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/sillytavern.png",
       "download_count": 0,
       "app_type": "native",
       "category": "ai",
