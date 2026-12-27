@@ -125,6 +125,12 @@ UGStore 是自用的第三方 UGOS 应用商店。外部开发者有两种方式
 
 ## 三、开发要求与自测
 
+> 本仓库 PR 会自动运行 `scripts/validate_catalog.py apps.json --check-remote`，校验目录结构、分类、按架构 SHA-256、下载链接与登记源；提交前也可在本地执行：
+> ```bash
+> python3 scripts/validate_catalog.py apps.json --check-remote
+> ```
+
+
 - 使用 ugcli 1.1.0.25 打包，`ugcli check` 通过；`app_id` 与 `project.yaml` 的 `app_id` 一致。
 - 更新必须保持同一 `appname`，发布新包使用新的四段版本号和文件名（下载地址缓存时间较长，不能覆盖同名文件）。
 - 下载链接按架构填写，至少提供当前用户设备的架构；不要填写带账号密码或内网不可达的地址。

@@ -17,6 +17,7 @@
 - [ ] `appname` 与 UPK 内 `project.yaml` 的 `app_id` 一致
 - [ ] 应用源可公开访问，`apps.json` 为合法 JSON，图标和下载链接可访问
 - [ ] 已在 UGOS 设备上实测安装、打开、停止/启动、升级（如为更新）、卸载
+- [ ] 本地已运行 `python3 scripts/validate_catalog.py apps.json --check-remote` 通过（CI 也会自动校验）
 - [ ] 更新时 `upk_version` 已增大且使用新的 UPK 文件名
 - [ ] 已确认拥有该应用的分发权，应用不含恶意代码或凭据窃取行为
 - [ ] 了解：合并后本应用源的版本更新会自动生效，无需再次提 PR；源地址/appname 变更需重新提 PR
