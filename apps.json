@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-28",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0039",
+      "upk_version": "0.1.0.0040",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0039.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0039.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0040.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0040.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
@@ -288,26 +288,26 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0039：Docker 应用图标右下角的 Docker 角标更醒目（加大尺寸、圆形底、鲸鱼图标更清晰）。",
+      "post_install_note": "0040：安装/卸载任务不再受浏览器关闭或页面刷新影响，任务会继续执行，重新打开商店可查看进度；自定义目录源仅支持 https 公网地址，内网地址将被拒绝添加。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0039.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0039.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0040.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0040.upk",
           "label": "amd64 安装包",
-          "size": 3629776,
-          "sha256": "12a23f8423ba707eedfddaa1f8afab578ce5eb325c3da63aeacd341d5f43361a"
+          "size": 3630694,
+          "sha256": "4fc663ab482818ef79b9f9e007207f0ca88e65af0ae247a072dc0e48820ea73f"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0039.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0039.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0040.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0040.upk",
           "label": "arm64 安装包",
-          "size": 3224399,
-          "sha256": "bad40984df1d91d05c5dd9ddf2af77a136a5b5c50dc52bda95ac31575a666857"
+          "size": 3225774,
+          "sha256": "783191d83aacc72627d7c855253bfacd2cb41df4bc28b581544971188564b987"
         }
       ]
     },
