@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0045",
+      "upk_version": "0.1.0.0046",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0045.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0045.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0046.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
@@ -288,29 +288,29 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0045：分类浏览统一：发现页与应用库共用分类卡片并保留选中状态，应用库支持原地筛选与全部应用重置；移动端应用库改为单列避免标题截断。设置弹窗合并保存并增加未保存关闭确认，已安装列表新增更多操作菜单，新增显式批量模式、任务筛选/分页、全局操作进度、离线提示与搜索清除。",
+      "post_install_note": "0046：修复更新后仍显示旧版界面的问题：静态资源使用构建号版本参数，确保应用库顶部「按分类浏览」卡片等 0045 改动立即生效。0045：分类浏览统一：发现页与应用库共用分类卡片并保留选中状态，应用库支持原地筛选与全部应用重置；移动端应用库单列；设置弹窗单保存与未保存确认，已安装列表更多菜单、批量模式、任务筛选/分页、全局操作进度、离线提示与搜索清除。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0045.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0045.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
           "label": "amd64 安装包",
           "size": 3701851,
-          "sha256": "7cd3a4058260ccfa2f2eeabe8ddabb1d92900764a318bed284a6561bd1169b2c"
+          "sha256": "a579d9d079dac8b1a2f87832037035fcb9a00d38b394ba08dadfd2de21a073b7"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0045.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0045.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
           "label": "arm64 安装包",
-          "size": 3290328,
-          "sha256": "e749019499b79ba6ebaeeebb372779b31dad36c3a8d6598163e4d01ce5992400"
+          "size": 3290330,
+          "sha256": "92e14cc6e45928a66727a2b4d2df7ac06c56232518e9c9439f109cbc717be901"
         }
       ],
-      "release_notes": "0045 更新：\n- 分类体验：发现页与应用库共用同一套「按分类浏览」卡片（含全部应用与实际分类计数），进入应用库后保留分类入口与选中状态，支持原地筛选与一键重置全部。\n- 设置与安装：设置弹窗合并为单个保存入口并增加未保存关闭确认与页签脏标记；已安装列表新增行内操作菜单（启停/重启/配置/卸载），批量模式改为显式开关；详情页补充安装包大小等元信息。\n- 任务与反馈：任务中心增加状态筛选、分页与日志预览；全局操作进度条、离线提示与搜索清除按钮；移动端应用库单列布局、分类卡片横向滚动，并修复任务卡片与详情布局。"
+      "release_notes": "0046 更新：\n- 修复更新后应用仍加载旧版界面资源的问题：静态 JS/CSS 引用增加构建号版本参数，绕过网关 30 天强缓存。\n- 应用库顶部正常显示「按分类浏览」卡片并保留当前分类选中态，修复分类入口不统一与旧版提示文案。\n- 其余界面与交互改进同 0045。"
     },
     {
       "appname": "com.beijixing.sillytavern",
