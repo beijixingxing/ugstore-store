@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0046",
+      "upk_version": "0.1.0.0047",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0046.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0047.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0047.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
@@ -288,29 +288,29 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0046：修复更新后仍显示旧版界面的问题：静态资源使用构建号版本参数，确保应用库顶部「按分类浏览」卡片等 0045 改动立即生效。0045：分类浏览统一：发现页与应用库共用分类卡片并保留选中状态，应用库支持原地筛选与全部应用重置；移动端应用库单列；设置弹窗单保存与未保存确认，已安装列表更多菜单、批量模式、任务筛选/分页、全局操作进度、离线提示与搜索清除。",
+      "post_install_note": "0047：字体与对比度审查修复：暗色主题刷新按钮恢复高亮，修复搜索快捷键、侧栏计数、任务元信息等低对比文字；主操作按钮及悬停对比度达到 WCAG AA；红色更新角标、亮色提示/警告/危险/信任色统一加深或提亮，层级更清晰。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0047.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0047.upk",
           "label": "amd64 安装包",
-          "size": 3701851,
-          "sha256": "a579d9d079dac8b1a2f87832037035fcb9a00d38b394ba08dadfd2de21a073b7"
+          "size": 3701925,
+          "sha256": "5748a346b8b3016f4d3f4d33ab83b09cbf9d43ebeef8cc569987dd43662471d3"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0046.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0047.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0047.upk",
           "label": "arm64 安装包",
-          "size": 3290330,
-          "sha256": "92e14cc6e45928a66727a2b4d2df7ac06c56232518e9c9439f109cbc717be901"
+          "size": 3290634,
+          "sha256": "86783708103431aec6e7e5ee07b1bb56573c8240a4e4e1384d201af4e2586702"
         }
       ],
-      "release_notes": "0046 更新：\n- 修复更新后应用仍加载旧版界面资源的问题：静态 JS/CSS 引用增加构建号版本参数，绕过网关 30 天强缓存。\n- 应用库顶部正常显示「按分类浏览」卡片并保留当前分类选中态，修复分类入口不统一与旧版提示文案。\n- 其余界面与交互改进同 0045。"
+      "release_notes": "0047 更新：\n- 字体与对比度：暗色主题「刷新」按钮恢复清晰高亮；搜索快捷键、侧栏计数、任务元信息、更新角标、亮色提示/警告/危险/信任标签等文字对比度统一达标，按钮悬停不再变暗难读。\n- 新增暗色/亮色全页面文字对比度回归检查，避免后续样式回退。"
     },
     {
       "appname": "com.beijixing.sillytavern",
