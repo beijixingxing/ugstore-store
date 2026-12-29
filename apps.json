@@ -393,6 +393,51 @@
           "sha256": "b82e3165714fae24528c950b5eb726e6b843c02757f16e3c60274101baba63c9"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.daoliyu",
+      "display_name": "道理鱼音乐",
+      "subtitle": "私有音乐库 · 扫描整理与串流",
+      "description": "私有音乐管理系统。音乐库扫描与标签整理、专辑/歌手/歌单、歌词、有声书、音乐视频、在线音频转码与串流。原生应用，桌面内嵌窗口打开；首次打开自动完成管理员初始化，并把管理员账号密码发送到绿联「消息」中心（发送者：道理鱼音乐）。安装后在应用中心「配置」里选择音乐文件夹。",
+      "homepage_url": "https://daoliyu.cn",
+      "updated_at": "2026-12-29",
+      "version": "1.0.6",
+      "upk_version": "1.0.6.0006",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk"
+      },
+      "service_port": 28420,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/daoliyu.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "media",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "安装后在应用中心「配置」里选择音乐文件夹（DAOLIYU_MEDIA_DIR，可选音乐视频文件夹），然后「停止 → 启动」一次；启动后会自动把目录登记为扫描根。首次启动会自动创建管理员账号，并通过绿联「消息」中心把账号密码发给你（可据此在应用内「个人资料 → 修改密码」修改）；窗口打开时也会自动登录。",
+      "release_notes": "修复：将共享文件夹（软链挂载路径）设为扫描根时一级目录扫不到音乐的问题；升级后自动把旧扫描根迁移为真实目录并重新扫描。",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+          "file_name": "amd64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+          "label": "amd64 安装包",
+          "size": 152355380,
+          "sha256": "2ba20dfd186982f43956ed6811ccd7ac0f89fa9665a736084b2f6e1822b95b2e"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+          "file_name": "arm64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+          "label": "arm64 安装包",
+          "size": 136223842,
+          "sha256": "58286d2391e12650326e3488b2c147fa6d035249c19a6061beb47af46ad186d1"
+        }
+      ]
     }
   ],
   "sources": []
