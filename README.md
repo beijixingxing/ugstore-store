@@ -12,7 +12,7 @@ UGStore 应用商店的官方目录源。
 | **Komga** | `com.beijixing.komga` | 1.30.3.0015 | media | amd64 / arm64 | 开源漫画与电子书服务器，支持 CBZ/CBR/PDF/EPUB、多用户、阅读进度同步与 OPDS；自带 JRE，桌面窗口直接打开。 |
 | **论坛签到助手** | `com.beijixing.clubcheckin` | 0.1.0.0044 | utility | amd64 / arm64 | 自动签到本站论坛：日历视图展示已签/漏签，支持连续签到统计、每日定时+随机抖动、失败通知；Cookie 仅保存在本机并加密。 |
 | **轻视频** | `com.beijixing.litevideo` | 1.1.8.0003 | media | amd64 / arm64 | 本地短视频播放器：把 NAS 上的短视频、剧集和音乐整理成上下滑信息流，支持合集、番剧、播放历史与多用户。 |
-| **UGStore 应用商店** | `com.beijixing.ugstore` | 0.1.0.0051 | utility | amd64 / arm64 | 第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新；填写 UGOS 管理员账号后可直接安装/更新/卸载。 |
+| **UGStore 应用商店** | `com.beijixing.ugstore` | 0.1.0.0052 | utility | amd64 / arm64 | 第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新；填写 UGOS 管理员账号后可直接安装/更新/卸载。 |
 | **SillyTavern** | `com.beijixing.sillytavern` | 1.0.0.0027 | ai | amd64 | SillyTavern 1.19.1 原生应用：角色卡、世界书、预设、扩展、中文界面；多用户使用原生账号，数据按账号隔离保存在 NAS。 |
 | **爪爪岛** | `com.beijixing.tangmaolab` | 0.12.0.0002 | game | amd64 / arm64 | 面向亲子编程学习的开源 3D 海岛算术游戏：和宠物一起探险、练算术，包含纸艺工坊、伙伴对战、深海秘境与精灵王国；家长后台、每日游玩时长、语音朗读。非官方 UGOS 打包版（PolyForm 非商业许可）。 |
 | **道理鱼音乐** | `com.beijixing.daoliyu` | 1.0.6.0006 | media | amd64 / arm64 | 私有音乐管理系统：音乐库扫描与标签整理、专辑/歌手/歌单、歌词、有声书、音乐视频，在线转码与串流。 |
