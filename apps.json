@@ -277,10 +277,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0054",
+      "upk_version": "0.1.0.0055",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0054.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0054.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0055.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -296,23 +296,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0054.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0054.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
           "label": "amd64 安装包",
-          "size": 3864082,
-          "sha256": "87b056b131b11e9afe9bdc31adfc772476a1c722141fda59bf19eedaeac4dddb"
+          "size": 3866182,
+          "sha256": "2a6a167441fd4889fcb5fdc417b6a87e3221c616c48bca9e9638d44d0eaf9df0"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0054.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0054.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
           "label": "arm64 安装包",
-          "size": 3448615,
-          "sha256": "db8b02a14a542d3034084e2c49d67e659769b9cd41481eb9769a0cc95e9648e0"
+          "size": 3450231,
+          "sha256": "d9e32f9430b82be781d89b5f5445a5ffd5d745823eb5fb53cf1265ebb2a39b89"
         }
       ],
-      "release_notes": "0054 更新：\n- 全新石墨蓝调主题：亮色/暗色分层质感统一，按钮、卡片、弹窗、设置与开发者接入页整体翻新。\n- 应用展示名称统一为「UG Store」。\n- 修复首页统计卡文案为「查看全部应用」。\n- 包含 0053 版本化图标与全部此前改进。"
+      "release_notes": "0055 更新：\n- 新增 UGOS 管理端口设置（默认 9443）：在「设置 → 管理员账号」填写修改后的 UGOS HTTPS 管理端口，解决修改端口后无法登录的问题。\n- 「测试账号」按当前输入端口验证，无需先保存。\n- 包含 0054 版本及全部此前改进。"
     },
     {
       "appname": "com.beijixing.sillytavern",
