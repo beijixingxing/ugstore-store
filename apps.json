@@ -627,6 +627,63 @@
           "description": "轮播的默认间隔，留空默认 600 秒（10 分钟），最小 30 秒；可在应用内「轮播」页单独调整。"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.xerp",
+      "display_name": "x.erp 进销存",
+      "subtitle": "轻量级进销存 ERP · 非官方 UGOS 打包版",
+      "description": "轻量级 ERP：商品与库存、销售采购、往来财务、人事报表，支持多账套、多仓库、角色权限与开放 API。数据保存在 NAS 本地 SQLite 并每日自动备份，在桌面窗口内直接打开。非官方 UGOS 打包版（x.erp 以 AGPL-3.0 开源）。",
+      "homepage_url": "https://www.zhaoyoucai.xyz/xerp/",
+      "updated_at": "2026-12-30",
+      "version": "3.1.1",
+      "upk_version": "3.1.1.0001",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.xerp_3.1.1.0001.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.xerp_3.1.1.0001.upk"
+      },
+      "service_port": 28206,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/xerp.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "utility",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "首次打开用 admin 登录；随机初始密码会通过绿联「消息」中心通知管理员（也可在应用日志或数据目录 runtime/initial-admin.txt 查看）。默认只启用商品与库存模块，其余模块在「系统设置 → 常规设置」里开启。客户自助报修/在线报价二维码请在对应设置里点「设为当前地址」后再生成；应用更新请通过 UGStore 进行。",
+      "release_notes": "首个 UGOS 原生打包版本（3.1.1.0001，上游 x.erp v3.1.1）：桌面窗口内直接打开；多账套、多仓库、商品库存、销售采购、往来财务与报表；首启随机管理员密码经绿联「消息」中心通知；数据保存在 NAS 本地 SQLite 并每日自动备份；双架构 amd64/arm64。",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.xerp_3.1.1.0001.upk",
+          "file_name": "amd64_nasync_com.beijixing.xerp_3.1.1.0001.upk",
+          "label": "amd64 安装包",
+          "size": 39028226,
+          "sha256": "66f2a7a902662289fa43759c6c97caefa2a12ce4942674162ba8cc3b138a0ab4"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.xerp_3.1.1.0001.upk",
+          "file_name": "arm64_nasync_com.beijixing.xerp_3.1.1.0001.upk",
+          "label": "arm64 安装包",
+          "size": 38015186,
+          "sha256": "1fcf88fb521e3023a01ef10d2a45bbb081be65fd7821161053fbcd7fa037b112"
+        }
+      ],
+      "install_params": [
+        {
+          "key": "XERP_DATA_DIR",
+          "name": "数据目录",
+          "description": "存放账套数据库、备份和日志的文件夹，留空使用应用自己的数据目录（推荐）。选择其他文件夹会把账套数据存到那里；修改后请在应用中心「停止 → 启动」一次生效。切换目录等于切换一套数据。"
+        },
+        {
+          "key": "XERP_ADMIN_PASSWORD",
+          "name": "管理员密码",
+          "description": "管理员账号 admin 的密码（至少 6 位）。留空：首次启动自动生成随机密码，并通过绿联「消息」中心发送给管理员（同时写入应用日志与数据目录 runtime/initial-admin.txt 兜底）。填写后：每次启动都会把 admin 的密码重置为此值；在应用内改密后请记得同步修改或清空此项。"
+        }
+      ]
     }
   ],
   "sources": []
