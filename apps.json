@@ -318,11 +318,12 @@
       "display_name": "SillyTavern",
       "description": "SillyTavern 1.20.1 原生应用。角色卡、世界书、预设、扩展、中文界面；数据保存在 NAS。多用户使用 SillyTavern 原生账号：平时单人打开即用，管理员可在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据。支持扩展出网代理与 GitHub 镜像。",
       "homepage_url": "https://github.com/SillyTavern/SillyTavern",
-      "updated_at": "2026-12-27",
+      "updated_at": "2026-12-29",
       "version": "1.0.0",
       "upk_version": "1.0.0.0028",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0028.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.sillytavern_1.0.0.0028.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.sillytavern_1.0.0.0028.upk"
       },
       "service_port": 28080,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/sillytavern.png",
@@ -330,7 +331,8 @@
       "app_type": "native",
       "category": "ai",
       "platforms": [
-        "amd64"
+        "amd64",
+        "arm64"
       ],
       "post_install_note": "0028：升级到 SillyTavern 1.20.1 上游，并精简平台适配补丁（背景图加载修复、跨站嵌入兼容增强）。多用户使用 SillyTavern 原生账号——平时单人打开即用，管理员在应用内「用户设置 → Admin Panel」添加用户，按账号隔离数据。从旧版升级请直接在商店更新中心或详情页点「更新」（旧账号与数据自动迁移保留）；若未显示更新可在应用中心「应用管理」手动升级。应用设置：数据目录 / 出网代理。",
       "subtitle": "AI 角色扮演 聊天",
@@ -347,8 +349,18 @@
           "label": "amd64 安装包",
           "size": 151373727,
           "sha256": "cd4d6d3b2e6f2b6e1e665558e590fa2d5887ba8340674453896cbcb97bef6634"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.sillytavern_1.0.0.0028.upk",
+          "file_name": "arm64_nasync_com.beijixing.sillytavern_1.0.0.0028.upk",
+          "label": "arm64 安装包",
+          "size": 150346310,
+          "sha256": "72094be102fa937803123e75e24cb1a4662fc4b06a276499725cb975b02846b7"
         }
-      ]
+      ],
+      "release_notes": "新增 arm64（ARM 架构 NAS）安装包，应用功能与 amd64 版 0028 完全一致（SillyTavern 1.20.1）；已安装 amd64 版无需任何操作。"
     },
     {
       "appname": "com.beijixing.tangmaolab",
