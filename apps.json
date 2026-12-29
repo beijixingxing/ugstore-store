@@ -438,6 +438,68 @@
           "sha256": "58286d2391e12650326e3488b2c147fa6d035249c19a6061beb47af46ad186d1"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.magpie",
+      "display_name": "Magpie",
+      "subtitle": "AI 计划池网关 · 多模型聚合与自动切换",
+      "description": "把多家 AI 订阅 / API Key 聚合成一个本地网关：统一提供兼容接口，配额用尽自动切换，带可视化 Web 面板管理供应商、路由组、用量与网关 Key。原生应用，桌面窗口内打开。",
+      "homepage_url": "https://github.com/yetone/magpie",
+      "updated_at": "2026-12-29",
+      "version": "0.1.0",
+      "upk_version": "0.1.0.0006",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magpie_0.1.0.0006.upk"
+      },
+      "service_port": 28196,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/magpie.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "ai",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "install_params": [
+        {
+          "key": "MAGPIE_GATEWAY_PORT",
+          "name": "对外网关端口（留空用默认 3425）",
+          "description": "局域网其他电脑上的 agent（Claude Code、Codex、OpenCode 等）连接本机网关使用的端口，留空使用 3425。修改后请在应用中心停止再启动一次。"
+        },
+        {
+          "key": "MAGPIE_PROXY_URL",
+          "name": "出网代理",
+          "description": "访问模型供应商、更新和插件时使用的出网代理，留空不使用；支持 http、socks5，例如 http://192.168.0.112:7890。修改后请在应用中心停止再启动一次。"
+        },
+        {
+          "key": "MAGPIE_DATA_DIR",
+          "name": "数据目录",
+          "description": "存放配置、供应商密钥、登录态和用量历史的目录，留空使用应用自己的数据目录。修改后请在应用中心停止再启动一次。"
+        }
+      ],
+      "post_install_note": "从 UGOS 桌面打开后页面会自动登录；在 Magpie 中添加供应商/账号并配置路由组即可使用。网关默认监听 3425 端口：NAS 本机访问免 key，局域网其他电脑上的 Claude Code、Codex、OpenCode 等请在 Magpie「Gateway」页创建 Gateway Key，并将 Base URL 指向 http://<NAS IP>:3425（端口可在应用中心「配置」修改，修改后停止再启动）。出网代理可选填。应用已关闭上游自动更新，升级请通过 UGStore 进行。",
+      "release_notes": "新增 arm64 架构支持；升级上游 Magpie 至 0.1.7958（安全加固与性能改进）；修复后台进程退出后应用卡住不重启的问题；修复清空出网代理后旧代理仍生效的问题；日志隐藏代理账号密码；修复自定义数据目录访问权限。",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+          "file_name": "amd64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+          "label": "amd64 安装包",
+          "size": 55784017,
+          "sha256": "e5625701c8380befc536014f8b240f447e6599f7ae0ad14d3be33097946cabc3"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+          "file_name": "arm64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+          "label": "arm64 安装包",
+          "size": 49269590,
+          "sha256": "963a94cf068518687cc2759e5c8635fe9e6ec76fe47381a7812323561fb664e0"
+        }
+      ]
     }
   ],
   "sources": []

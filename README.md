@@ -16,6 +16,7 @@ UGStore 应用商店的官方目录源。
 | **SillyTavern** | `com.beijixing.sillytavern` | 1.0.0.0027 | ai | amd64 | SillyTavern 1.19.1 原生应用：角色卡、世界书、预设、扩展、中文界面；多用户使用原生账号，数据按账号隔离保存在 NAS。 |
 | **爪爪岛** | `com.beijixing.tangmaolab` | 0.12.0.0002 | game | amd64 / arm64 | 面向亲子编程学习的开源 3D 海岛算术游戏：和宠物一起探险、练算术，包含纸艺工坊、伙伴对战、深海秘境与精灵王国；家长后台、每日游玩时长、语音朗读。非官方 UGOS 打包版（PolyForm 非商业许可）。 |
 | **道理鱼音乐** | `com.beijixing.daoliyu` | 1.0.6.0006 | media | amd64 / arm64 | 私有音乐管理系统：音乐库扫描与标签整理、专辑/歌手/歌单、歌词、有声书、音乐视频，在线转码与串流。 |
+| **Magpie** | `com.beijixing.magpie` | 0.1.0.0006 | ai | amd64 / arm64 | AI 计划池网关：把多家 AI 订阅 / API Key 聚合成一个本地网关，配额用尽自动切换，带 Web 面板管理供应商、路由组、用量与网关 Key。 |
 
 每个应用的图标见 [`icons/`](icons/)（`<appname 末段>.png`）。
 
@@ -26,7 +27,7 @@ UGStore 应用商店的官方目录源。
 - [`DEVELOPERS.md`](DEVELOPERS.md)：开发者接入与上架流程。初次上架通过 PR 将应用源登记到 `apps.json` 的 `sources`，后续版本由开发者更新自己的 `apps.json` 自动生效，无需重复提 PR。
 - [`apps.schema.json`](apps.schema.json)：目录 JSON Schema（编辑器校验与字段说明）。
 - [`scripts/validate_catalog.py`](scripts/validate_catalog.py)：本地/CI 校验脚本；[`SECURITY.md`](SECURITY.md) 说明安全问题报告方式。
-- **Release 资产**：[`store-assets-0037`](https://github.com/beijixingxing/ugstore-store/releases/tag/store-assets-0037) 存放已上架 10 个应用的双架构（amd64 / arm64）UPK 安装包，文件名与 `apps.json` 的 `assets[].url` 对应。
+- **Release 资产**：[`store-assets-0037`](https://github.com/beijixingxing/ugstore-store/releases/tag/store-assets-0037) 存放已上架 11 个应用的双架构（amd64 / arm64）UPK 安装包，文件名与 `apps.json` 的 `assets[].url` 对应。
 
 常用字段：`appname`、`display_name`、`subtitle`、`description`、`version`、`upk_version`、`service_port`、`category`（`ai` / `network` / `utility` / `media` / `automation` / `download` / `content` / `system` / `browser` / `game`）、`platforms`、`download_urls`、`assets`（0030 起安装要求按架构登记 `sha256`/`size`）、`post_install_note`、`release_notes`、`build_source`、`install_params`；可选 `gateway_probe`。
 
