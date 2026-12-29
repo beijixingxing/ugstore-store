@@ -5,12 +5,12 @@
       "display_name": "Suwayomi",
       "description": "开源漫画阅读服务器，兼容 Mihon（Tachiyomi）扩展源，支持书库管理、自动更新、离线下载与备份。桌面窗口直接打开，无需跳转浏览器；自带 JRE 运行。首次打开后在「设置 → 扩展」添加扩展仓库即可搜索漫画。",
       "homepage_url": "https://github.com/Suwayomi/Suwayomi-Server",
-      "updated_at": "2026-12-27",
+      "updated_at": "2026-12-29",
       "version": "2.4.73",
-      "upk_version": "2.4.73.0004",
+      "upk_version": "2.4.73.0005",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.suwayomi_2.4.73.0005.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.suwayomi_2.4.73.0005.upk"
       },
       "service_port": 28202,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/suwayomi.png",
@@ -27,22 +27,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk",
-          "file_name": "amd64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.suwayomi_2.4.73.0005.upk",
+          "file_name": "amd64_nasync_com.beijixing.suwayomi_2.4.73.0005.upk",
           "label": "amd64 安装包",
-          "size": 209846516,
-          "sha256": "c80a2c47a719291effa8bf3fc30eeab6f2d7575d2a51ae2c736e614a1a2671bb"
+          "size": 209847911,
+          "sha256": "8cc0590e0b9b1e7d5509539ee9ead8927c598e979c54359106877cd873da6238"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk",
-          "file_name": "arm64_nasync_com.beijixing.suwayomi_2.4.73.0004.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.suwayomi_2.4.73.0005.upk",
+          "file_name": "arm64_nasync_com.beijixing.suwayomi_2.4.73.0005.upk",
           "label": "arm64 安装包",
-          "size": 208281873,
-          "sha256": "537cc0fab8b6e7fd62ccc9ea2894e91a95fef1644f2f309db38c8410a973de66"
+          "size": 208284172,
+          "sha256": "99576ca2ec3c61bf65ca4eea6189567733047f24b3836d3fb47131d0302a4878"
         }
-      ]
+      ],
+      "release_notes": "修复应用在后台启动或重启期间打开窗口卡在加载画面的问题：现在会显示等待提示，服务就绪后自动刷新进入界面；同时修复升级后内置 WebUI 版本信息未同步的问题。"
     },
     {
       "appname": "com.beijixing.fluxor",

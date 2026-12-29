@@ -6,7 +6,7 @@ UGStore 应用商店的官方目录源。
 
 | 应用 | 应用 ID | 版本 | 分类 | 平台 | 简介 |
 |---|---|---|---|---|---|
-| **Suwayomi** | `com.beijixing.suwayomi` | 2.4.73.0004 | media | amd64 / arm64 | 开源漫画阅读服务器，兼容 Mihon（Tachiyomi）扩展源，支持书库管理、自动更新、离线下载与备份；桌面窗口直接打开，自带 JRE。 |
+| **Suwayomi** | `com.beijixing.suwayomi` | 2.4.73.0005 | media | amd64 / arm64 | 开源漫画阅读服务器，兼容 Mihon（Tachiyomi）扩展源，支持书库管理、自动更新、离线下载与备份；桌面窗口直接打开，自带 JRE。 |
 | **Fluxor** | `com.beijixing.fluxor` | 2.2.1.0005 | network | amd64 / arm64 | Mihomo（Clash.Meta）管理面板与订阅生成：内核启停/热重载、订阅合并/切换、规则与流量隧道、TProxy 透明代理与 TUN、实时流量与节点测速。Docker 应用。 |
 | **go-music-dl** | `com.beijixing.gomusicdl` | 1.1.13.0005 | media | amd64 / arm64 | 聚合搜索与下载多平台音乐（网易云、QQ、酷狗、酷我、咪咕、汽水等），网页试听、下载无损与歌词，也可把 NAS 已有音乐建成本地音乐库。 |
 | **Komga** | `com.beijixing.komga` | 1.30.3.0015 | media | amd64 / arm64 | 开源漫画与电子书服务器，支持 CBZ/CBR/PDF/EPUB、多用户、阅读进度同步与 OPDS；自带 JRE，桌面窗口直接打开。 |
