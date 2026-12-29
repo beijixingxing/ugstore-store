@@ -275,10 +275,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0048",
+      "upk_version": "0.1.0.0049",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0048.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0048.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0049.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
@@ -288,29 +288,29 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0048：全新图标：苹果 App Store 风格蓝紫渐变 + 略微收细的白色 A 笔触，统一 Big Sur 圆角；桌面、侧栏与关于页图标同步更新。",
+      "post_install_note": "0049：全新深炭灰四宫格图标：深炭灰磨砂底板、浅银白哑光四方块、底部三颗黄绿色指示灯，精致深色科技工具风；桌面、侧栏、关于页与商店目录同步更新。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0048.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0048.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
           "label": "amd64 安装包",
-          "size": 3719307,
-          "sha256": "17d243cc327243aed1f688777c8a830bf93646dfc76d94487134f024479b20f5"
+          "size": 3843358,
+          "sha256": "f9418cc869d2830274ce324c525c61e94df5669866c8cd01322a8ad398010037"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0048.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0048.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
           "label": "arm64 安装包",
-          "size": 3307500,
-          "sha256": "59e8b60036edb9f4d3be51cca1fd3703fa338a6bf891f782e0bd2e1a2a4db035"
+          "size": 3431296,
+          "sha256": "cea92befab28c4ff1ebae076ac459264c66aa86bb35faf0985faee5159e007b5"
         }
       ],
-      "release_notes": "0048 更新：\n- 全新应用图标：保留苹果 App Store 识别感的白色 A，配色调整为青蓝 → 靛蓝渐变，笔触略微收细，图标圆角统一为 Big Sur squircle。\n- 桌面、侧栏、关于页与商店目录图标同步更新。"
+      "release_notes": "0049 更新：\n- 更换为全新深炭灰四宫格图标：磨砂深炭灰底板、浅银白哑光 2×2 方块与底部三颗黄绿色指示灯。\n- 图标圆角统一、边缘干净无水印；桌面、侧栏、关于页与商店目录图标同步更新。"
     },
     {
       "appname": "com.beijixing.sillytavern",
