@@ -512,6 +512,63 @@
           "sha256": "963a94cf068518687cc2759e5c8635fe9e6ec76fe47381a7812323561fb664e0"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.hongguo",
+      "display_name": "红果短剧",
+      "subtitle": "红果短剧网页版 · 非官方 UGOS 打包版",
+      "description": "红果短剧网页版：在 NAS 桌面窗口内浏览、播放与下载短剧，支持多账号同步、收藏追剧、自定义 JS 数据源与下载到 NAS。首次打开需输入访问口令（随机口令通过绿联「消息」中心通知管理员，也可在应用中心「配置」里自行设置）。非官方 UGOS 打包版（上游 hongguo-web 以 GPL-3.0 开源），仅供个人学习与自用。",
+      "homepage_url": "https://github.com/kid941005/hongguo-web",
+      "updated_at": "2026-12-29",
+      "version": "0.22.0",
+      "upk_version": "0.22.0.0002",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.hongguo_0.22.0.0002.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.hongguo_0.22.0.0002.upk"
+      },
+      "service_port": 28207,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/hongguo.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "media",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "首次打开会弹出访问口令框；首启随机口令通过绿联「消息」中心通知管理员（也可在应用日志或数据目录 runtime/access-token.txt 查看，或在应用中心「配置 → 访问口令」自行设置）。服务端转码默认自动探测硬编（nvenc/qsv/vaapi），不可用时回退 x264 软编（最大 2 路并发）；包内已含 ffmpeg 与官方高清取址所需的 Python SDK；数据与下载默认保存在应用数据目录，可在「配置 → 数据目录」改到共享文件夹。应用更新请通过 UGStore 进行（已关闭上游热更新）。非官方 UGOS 打包版，仅供个人学习与自用。",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.hongguo_0.22.0.0002.upk",
+          "file_name": "amd64_nasync_com.beijixing.hongguo_0.22.0.0002.upk",
+          "label": "amd64 安装包",
+          "size": 257585084,
+          "sha256": "7aa0ea9bfc9e4c08e7c6b54cdf4506695aece378bfc57d6d1859d2b1f5bae0e6"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.hongguo_0.22.0.0002.upk",
+          "file_name": "arm64_nasync_com.beijixing.hongguo_0.22.0.0002.upk",
+          "label": "arm64 安装包",
+          "size": 213523409,
+          "sha256": "6f516260e111a5b0a9379c025cfd133a9a278e80a3795133e35530e68ff7f749"
+        }
+      ],
+      "install_params": [
+        {
+          "key": "HONGGUO_DATA_DIR",
+          "name": "数据目录",
+          "description": "存放账号数据库、缓存与下载文件的文件夹，留空使用应用自己的数据目录。选择 NAS 共享文件夹可让下载的短剧直接出现在该目录；修改后请在应用中心「停止 → 启动」一次生效。"
+        },
+        {
+          "key": "HONGGUO_ACCESS_TOKEN",
+          "name": "访问口令",
+          "description": "整站访问口令；留空则首次启动自动生成随机口令并通过绿联「消息」中心通知管理员（也写入应用日志与数据目录 runtime/access-token.txt）。填写后每次启动使用此口令。"
+        }
+      ],
+      "release_notes": "首个 UGOS 原生打包版本（0.22.0.0002，上游 hongguo-web 0.22.0）：桌面窗口内直接打开；访问口令首启随机生成并经绿联「消息」中心通知；内置 ffmpeg n8.1（VVC 解码 + x264/VAAPI/QSV 硬编自动探测，失败回退 x264）；内置 Python SDK v5 取址兜底；支持账号同步、收藏追剧、自定义 JS 数据源与下载到 NAS；双架构 amd64/arm64。"
     }
   ],
   "sources": []

@@ -18,6 +18,8 @@ UG store 的官方目录源。
 | **道理鱼音乐** | `com.beijixing.daoliyu` | 1.0.6.0006 | media | amd64 / arm64 | 私有音乐管理系统：音乐库扫描与标签整理、专辑/歌手/歌单、歌词、有声书、音乐视频，在线转码与串流。 |
 | **Magpie** | `com.beijixing.magpie` | 0.1.0.0006 | ai | amd64 / arm64 | AI 计划池网关：把多家 AI 订阅 / API Key 聚合成一个本地网关，配额用尽自动切换，带 Web 面板管理供应商、路由组、用量与网关 Key。 |
 
+| **红果短剧** | `com.beijixing.hongguo` | 0.22.0.0002 | media | amd64 / arm64 | 红果短剧网页版：在 NAS 桌面窗口内浏览、播放与下载短剧，支持账号同步、收藏追剧、自定义 JS 数据源与下载到 NAS。非官方 UGOS 打包版（上游 hongguo-web 以 GPL-3.0 开源，仅供个人学习与自用）。 |
+
 每个应用的图标见 [`icons/`](icons/)（`<appname 末段>.png`）。
 
 ## 仓库内容
