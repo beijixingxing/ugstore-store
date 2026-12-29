@@ -275,12 +275,12 @@
       "display_name": "UG Store",
       "description": "第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新。在商店设置填写 UGOS 管理员账号后，点击「安装 / 更新 / 卸载」直接在本机应用中心执行。",
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-30",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0055",
+      "upk_version": "0.1.0.0056",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0055.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0056.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0056.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -296,23 +296,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0056.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0056.upk",
           "label": "amd64 安装包",
-          "size": 3866182,
-          "sha256": "2a6a167441fd4889fcb5fdc417b6a87e3221c616c48bca9e9638d44d0eaf9df0"
+          "size": 3868178,
+          "sha256": "f84574b8fe98751f95c99e8b7b9d4a828d5ac5d2c61e8db9a38a02bc5e6f572f"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0055.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0056.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0056.upk",
           "label": "arm64 安装包",
-          "size": 3450231,
-          "sha256": "d9e32f9430b82be781d89b5f5445a5ffd5d745823eb5fb53cf1265ebb2a39b89"
+          "size": 3452240,
+          "sha256": "821f37f1edc85dfbdf28d0e5eb6013c1ebfe5f2c98185e7d5b2127348e034711"
         }
       ],
-      "release_notes": "0055 更新：\n- 新增 UGOS 管理端口设置（默认 9443）：在「设置 → 管理员账号」填写修改后的 UGOS HTTPS 管理端口，解决修改端口后无法登录的问题。\n- 「测试账号」按当前输入端口验证，无需先保存。\n- 包含 0054 版本及全部此前改进。"
+      "release_notes": "0056 更新：\n- 手机端顶部导航吸顶：下滑浏览应用时导航不再消失。\n- 手机端体验优化：320px 小屏标题与全部导航标签不再被裁切；输入框字号适配避免 iOS 聚焦放大页面；搜索框整块可点；底部安装/批量栏不再重叠；触屏点按不再残留悬停高亮；打开应用在手机端直接跳转，避免被弹窗拦截。\n- 包含 0055 版本及全部此前改进。"
     },
     {
       "appname": "com.beijixing.sillytavern",
