@@ -94,12 +94,12 @@
       "display_name": "go-music-dl 音乐下载",
       "description": "聚合搜索与下载多平台音乐（网易云、QQ、酷狗、酷我、咪咕、汽水等），网页里试听、下载无损与歌词，也支持把 NAS 上已有音乐建成本地音乐库。首次打开自动完成初始化，直接在窗口里使用，无需在浏览器另行登录。",
       "homepage_url": "https://github.com/guohuiyuan/go-music-dl",
-      "updated_at": "2026-12-27",
+      "updated_at": "2026-12-29",
       "version": "1.1.13",
-      "upk_version": "1.1.13.0005",
+      "upk_version": "1.1.13.0006",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.13.0006.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.13.0006.upk"
       },
       "service_port": 28195,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/gomusicdl.png",
@@ -116,22 +116,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
-          "file_name": "amd64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.gomusicdl_1.1.13.0006.upk",
+          "file_name": "amd64_nasync_com.beijixing.gomusicdl_1.1.13.0006.upk",
           "label": "amd64 安装包",
-          "size": 15230988,
-          "sha256": "35a4756287c6783f11dec974c318afeeb9182ef18eb0b5086822305443283af0"
+          "size": 15231035,
+          "sha256": "ecb63626f93f43474d91569ba224e08dd365535f00811c55b77c975a0fcdc8d8"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
-          "file_name": "arm64_nasync_com.beijixing.gomusicdl_1.1.13.0005.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.gomusicdl_1.1.13.0006.upk",
+          "file_name": "arm64_nasync_com.beijixing.gomusicdl_1.1.13.0006.upk",
           "label": "arm64 安装包",
-          "size": 13257567,
-          "sha256": "ba62a5a79ea5a865f570d058c3af95db6c30e875b380f861cc47b3b975f06bc8"
+          "size": 13257625,
+          "sha256": "237d1d4c5a071e5ecaa6bb113290922366cfd34e2e7d94acac2b93ddca991097"
         }
-      ]
+      ],
+      "release_notes": "修复桌面窗口打开时的白屏加载页：窗口底色改为深色，加载页改为无内容跳转并跟随系统明暗。"
     },
     {
       "appname": "com.beijixing.komga",
@@ -414,10 +415,10 @@
       "homepage_url": "https://daoliyu.cn",
       "updated_at": "2026-12-29",
       "version": "1.0.6",
-      "upk_version": "1.0.6.0006",
+      "upk_version": "1.0.6.0007",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.daoliyu_1.0.6.0007.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.daoliyu_1.0.6.0007.upk"
       },
       "service_port": 28420,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/daoliyu.png",
@@ -429,25 +430,25 @@
         "arm64"
       ],
       "post_install_note": "安装后在应用中心「配置」里选择音乐文件夹（DAOLIYU_MEDIA_DIR，可选音乐视频文件夹），然后「停止 → 启动」一次；启动后会自动把目录登记为扫描根。首次启动会自动创建管理员账号，并通过绿联「消息」中心把账号密码发给你（可据此在应用内「个人资料 → 修改密码」修改）；窗口打开时也会自动登录。",
-      "release_notes": "修复：将共享文件夹（软链挂载路径）设为扫描根时一级目录扫不到音乐的问题；升级后自动把旧扫描根迁移为真实目录并重新扫描。",
+      "release_notes": "修复桌面窗口打开时的白屏加载页：窗口底色改为深色，加载页改为无内容跳转并跟随系统明暗。包含 0006 的共享文件夹扫描根修复。",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
-          "file_name": "amd64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.daoliyu_1.0.6.0007.upk",
+          "file_name": "amd64_nasync_com.beijixing.daoliyu_1.0.6.0007.upk",
           "label": "amd64 安装包",
-          "size": 152355380,
-          "sha256": "2ba20dfd186982f43956ed6811ccd7ac0f89fa9665a736084b2f6e1822b95b2e"
+          "size": 152355739,
+          "sha256": "265efab87e3b3c371bbfa39db8593b584f1ae30eb041f52c475d30eaf684e46e"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
-          "file_name": "arm64_nasync_com.beijixing.daoliyu_1.0.6.0006.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.daoliyu_1.0.6.0007.upk",
+          "file_name": "arm64_nasync_com.beijixing.daoliyu_1.0.6.0007.upk",
           "label": "arm64 安装包",
-          "size": 136223842,
-          "sha256": "58286d2391e12650326e3488b2c147fa6d035249c19a6061beb47af46ad186d1"
+          "size": 136223602,
+          "sha256": "f44d5b5c9bec9325c1f82d2157dfa2d0b3fed587480564ab70e5d10540c27929"
         }
       ]
     },
@@ -459,10 +460,10 @@
       "homepage_url": "https://github.com/yetone/magpie",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0006",
+      "upk_version": "0.1.0.0007",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magpie_0.1.0.0006.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magpie_0.1.0.0007.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magpie_0.1.0.0007.upk"
       },
       "service_port": 28196,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/magpie.png",
@@ -491,25 +492,25 @@
         }
       ],
       "post_install_note": "从 UGOS 桌面打开后页面会自动登录；在 Magpie 中添加供应商/账号并配置路由组即可使用。网关默认监听 3425 端口：NAS 本机访问免 key，局域网其他电脑上的 Claude Code、Codex、OpenCode 等请在 Magpie「Gateway」页创建 Gateway Key，并将 Base URL 指向 http://<NAS IP>:3425（端口可在应用中心「配置」修改，修改后停止再启动）。出网代理可选填。应用已关闭上游自动更新，升级请通过 UGStore 进行。",
-      "release_notes": "新增 arm64 架构支持；升级上游 Magpie 至 0.1.7958（安全加固与性能改进）；修复后台进程退出后应用卡住不重启的问题；修复清空出网代理后旧代理仍生效的问题；日志隐藏代理账号密码；修复自定义数据目录访问权限。",
+      "release_notes": "修复桌面窗口打开时的白屏加载页：窗口底色改为深色，加载页改为无内容跳转并跟随系统明暗。包含 0006 的 arm64 支持与上游 0.1.7958。",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
-          "file_name": "amd64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magpie_0.1.0.0007.upk",
+          "file_name": "amd64_nasync_com.beijixing.magpie_0.1.0.0007.upk",
           "label": "amd64 安装包",
-          "size": 55784017,
-          "sha256": "e5625701c8380befc536014f8b240f447e6599f7ae0ad14d3be33097946cabc3"
+          "size": 55784072,
+          "sha256": "1464d9c94584728f53557540d135075e35c07edcbfcd134df26eb266ed9032f1"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
-          "file_name": "arm64_nasync_com.beijixing.magpie_0.1.0.0006.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magpie_0.1.0.0007.upk",
+          "file_name": "arm64_nasync_com.beijixing.magpie_0.1.0.0007.upk",
           "label": "arm64 安装包",
-          "size": 49269590,
-          "sha256": "963a94cf068518687cc2759e5c8635fe9e6ec76fe47381a7812323561fb664e0"
+          "size": 49269622,
+          "sha256": "2c87892c183fd89f5fa0144a4322ba3f770e3f258290cda749e0d98020592f62"
         }
       ]
     },
