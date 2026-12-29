@@ -276,10 +276,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0050",
+      "upk_version": "0.1.0.0051",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0050.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0051.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0051.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
@@ -295,23 +295,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0051.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0051.upk",
           "label": "amd64 安装包",
-          "size": 3864989,
-          "sha256": "2cef93cd091f80e02e20a1e0e22f06909f9fc52d31868bb93eef3d5e4726b8dc"
+          "size": 3864368,
+          "sha256": "fa606dd56d2a4f0f484638bb012237461e35674192bf7f7f17a5f0d4bc872e1d"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0051.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0051.upk",
           "label": "arm64 安装包",
-          "size": 3449371,
-          "sha256": "3797132637e32ef5c2a26a91954089fc020749992b235beb29b826816d73e584"
+          "size": 3448749,
+          "sha256": "64d40c888a44fb1cb218f36c39eeafb80f8fcfbc6108c6bdb4f3ae5c5a908517"
         }
       ],
-      "release_notes": "新增真实下载次数统计：卡片显示「已下载 N 次」，详情新增应用端口；应用卡片移除版本号（版本可在详情查看）。匿名统计仅上报随机安装标识、已安装应用与版本及下载/安装事件。"
+      "release_notes": "0051 界面优化：\n- 详情页信息更紧凑均衡，新增「应用端口」、始终显示相关应用（无同分类时推荐其他应用）。\n- 操作区「打开 / 卸载应用」并排一行，停止/重启保持可见并等宽对齐；移除无用的「配置参数」入口与按钮中间提示文字。\n- 应用卡片改为 4 列紧凑网格，保留「已下载 N 次」，去掉版本号（版本在详情查看）；列表与侧栏同步收紧。"
     },
     {
       "appname": "com.beijixing.sillytavern",
