@@ -276,10 +276,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-29",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0049",
+      "upk_version": "0.1.0.0050",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0049.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0050.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore.png",
@@ -289,29 +289,29 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "0049：全新深炭灰四宫格图标：深炭灰磨砂底板、浅银白哑光四方块、底部三颗黄绿色指示灯，精致深色科技工具风；桌面、侧栏、关于页与商店目录同步更新。",
+      "post_install_note": "首次使用请在左侧栏底部「设置」中填写 UGOS 管理员账号与密码；「安装 / 更新 / 卸载」由本机应用中心执行。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
           "label": "amd64 安装包",
-          "size": 3843358,
-          "sha256": "f9418cc869d2830274ce324c525c61e94df5669866c8cd01322a8ad398010037"
+          "size": 3864989,
+          "sha256": "2cef93cd091f80e02e20a1e0e22f06909f9fc52d31868bb93eef3d5e4726b8dc"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0049.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0050.upk",
           "label": "arm64 安装包",
-          "size": 3431296,
-          "sha256": "cea92befab28c4ff1ebae076ac459264c66aa86bb35faf0985faee5159e007b5"
+          "size": 3449371,
+          "sha256": "3797132637e32ef5c2a26a91954089fc020749992b235beb29b826816d73e584"
         }
       ],
-      "release_notes": "0049 更新：\n- 更换为全新深炭灰四宫格图标：磨砂深炭灰底板、浅银白哑光 2×2 方块与底部三颗黄绿色指示灯。\n- 图标圆角统一、边缘干净无水印；桌面、侧栏、关于页与商店目录图标同步更新。"
+      "release_notes": "新增真实下载次数统计：卡片显示「已下载 N 次」，详情新增应用端口；应用卡片移除版本号（版本可在详情查看）。匿名统计仅上报随机安装标识、已安装应用与版本及下载/安装事件。"
     },
     {
       "appname": "com.beijixing.sillytavern",
