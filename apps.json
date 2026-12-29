@@ -570,6 +570,63 @@
         }
       ],
       "release_notes": "首个 UGOS 原生打包版本（0.22.0.0002，上游 hongguo-web 0.22.0）：桌面窗口内直接打开；访问口令首启随机生成并经绿联「消息」中心通知；内置 ffmpeg n8.1（VVC 解码 + x264/VAAPI/QSV 硬编自动探测，失败回退 x264）；内置 Python SDK v5 取址兜底；支持账号同步、收藏追剧、自定义 JS 数据源与下载到 NAS；双架构 amd64/arm64。"
+    },
+    {
+      "appname": "com.beijixing.wallpaper",
+      "display_name": "壁纸",
+      "subtitle": "浏览 NAS 图片并自动更换桌面壁纸",
+      "description": "管理并真正更换 UGOS 系统桌面壁纸：浏览 NAS 上的图片文件夹、点开看大图、挑选多张图片或整个文件夹加入轮播队列，按设定间隔自动换壁纸。在应用内「设置」里填写 UGOS 管理员账号后即可生效。",
+      "homepage_url": "https://github.com/beijixingxing/ugstore-store",
+      "updated_at": "2026-12-30",
+      "version": "0.1.0",
+      "upk_version": "0.1.0.0025",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.wallpaper_0.1.0.0025.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.wallpaper_0.1.0.0025.upk"
+      },
+      "service_port": 28204,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/wallpaper.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "utility",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "安装后先在应用中心「配置」里选择壁纸文件夹（可多选，会递归扫描 jpg/jpeg/png/webp/bmp/gif），保存后「停止 → 启动」一次。打开应用后在左栏底部「设置」填写 UGOS 管理员账号并保存（密码只保存不显示）；选图点「设为壁纸」即可更换桌面壁纸，也可把多张图片或整个文件夹加入轮播队列，按 1 分钟到 24 小时的间隔自动更换。壁纸按账号保存，只作用于所填管理员账号自己的桌面。",
+      "release_notes": "0.1.0.0025：修复设为壁纸响应变慢：最近壁纸记录改为快速原子写入，不再在应用壁纸上同步等待磁盘 fsync；带显示方式设为壁纸时跳过多余的配置查询，并移除应用后重复拉取当前壁纸的请求。预览选图提速：预览图改为 1000px（常见 4K 图可跳过二次缩放），打开或切换时先即时显示已缓存缩略图，再无缝替换为清晰预览。最近壁纸记录自 0023 起持久化，之后更新会持续保留。",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.wallpaper_0.1.0.0025.upk",
+          "file_name": "amd64_nasync_com.beijixing.wallpaper_0.1.0.0025.upk",
+          "label": "amd64 安装包",
+          "size": 3318931,
+          "sha256": "c07b0192552e31f067f7fcaf64d9d6ba3d310e14e99dd5255df8bc46f63f85bb"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.wallpaper_0.1.0.0025.upk",
+          "file_name": "arm64_nasync_com.beijixing.wallpaper_0.1.0.0025.upk",
+          "label": "arm64 安装包",
+          "size": 2895491,
+          "sha256": "335466b73d940d69560ebf2d35610a0f16fcc93f90a58eaec07e13abcf4e08fd"
+        }
+      ],
+      "install_params": [
+        {
+          "key": "WALLPAPER_DIRS",
+          "name": "壁纸文件夹",
+          "description": "存放壁纸图片的文件夹（jpg / jpeg / png / webp / bmp / gif），会递归扫描，可多选；也可在应用中心「添加文件夹 / 访问路径」授权。修改后请在应用中心停止再启动一次。"
+        },
+        {
+          "key": "WALLPAPER_INTERVAL",
+          "name": "默认轮播间隔（秒）",
+          "description": "轮播的默认间隔，留空默认 600 秒（10 分钟），最小 30 秒；可在应用内「轮播」页单独调整。"
+        }
+      ]
     }
   ],
   "sources": []
