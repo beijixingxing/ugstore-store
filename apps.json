@@ -277,10 +277,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-30",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0060",
+      "upk_version": "0.1.0.0062",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0060.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0060.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0062.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -296,23 +296,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0060.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0060.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
           "label": "amd64 安装包",
-          "size": 3874557,
-          "sha256": "a138c8490012eeff3c0369dd64a223d3b17b8ef47aec92e9650302bc65798a0e"
+          "size": 3878191,
+          "sha256": "db2ee9ae871170d2ec0f67547c2d0a23b16839db84a76e260cf714e28277303d"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0060.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0060.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
           "label": "arm64 安装包",
-          "size": 3458619,
-          "sha256": "fdd5319f223ce80e19e7c5c8fc70e75903d508bf45e672944a42e0f598864c06"
+          "size": 3462812,
+          "sha256": "3222ef99a13f90152d0660d4321da41f25745b8bb609785a8f49da56feecb389"
         }
       ],
-      "release_notes": "0060 更新：\n- 优化「发现」与「应用库」分工：首页改为「精选推荐」（排除顶部推荐应用，优先展示可安装/可更新应用），并提供「查看全部应用」入口；应用库保留全部应用与筛选、排序功能。\n- 优化应用卡片底部信息层级：状态标记与下载次数之间增加分隔，下载数展示更清晰。\n- 优化已安装列表：可更新标记移到应用名称旁，版本信息合并为单行（如 v1.0 → v1.1），减少换行与行高。\n- 修复切换页面时重复刷新隐藏列表导致的图标请求中断问题。\n- 包含 0059 版本及全部此前改进。"
+      "release_notes": "0062 更新：\n- 修复已安装的第三方应用与 Docker 应用（如网络监控 NetMon、Fluxor 等）被误判为未安装的问题：改为以本机应用中心的应用详情状态为准读取安装状态、已安装版本与运行状态，安装完成后可正确转为已安装并可打开，不再长时间显示安装中或回退为需要安装。\n- 修复应用中心明确返回未安装时，仍因内部服务端口被占用而被误判为已安装的问题。\n- 包含 0060 版本及全部此前改进。"
     },
     {
       "appname": "com.beijixing.sillytavern",
