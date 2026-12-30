@@ -1,0 +1,32 @@
+name: Sync release assets (latest versions)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/sync-release-assets.yml"
+      - "scripts/sync_release_assets.py"
+      - "apps.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-release-assets
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Sync latest UPK assets to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_release_assets.py --repo "${{ github.repository }}" --catalog apps.json --tag store-assets-latest --cleanup-old

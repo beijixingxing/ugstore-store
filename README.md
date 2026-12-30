@@ -30,7 +30,7 @@ UG store 的官方目录源。
 - [`DEVELOPERS.md`](DEVELOPERS.md)：开发者接入与上架流程。初次上架通过 PR 将应用源登记到 `apps.json` 的 `sources`，后续版本由开发者更新自己的 `apps.json` 自动生效，无需重复提 PR。
 - [`apps.schema.json`](apps.schema.json)：目录 JSON Schema（编辑器校验与字段说明）。
 - [`scripts/validate_catalog.py`](scripts/validate_catalog.py)：本地/CI 校验脚本；[`SECURITY.md`](SECURITY.md) 说明安全问题报告方式。
-- **历史 Release 归档**：[`store-assets-0037`](https://github.com/beijixingxing/ugstore-store/releases/tag/store-assets-0037) 是早期版本归档（仅含当时 8 个应用的旧版 UPK，与当前目录版本不同步）。当前各应用的下载地址、大小与 SHA-256 一律以 `apps.json` 的 `assets[]` 为准。
+- **最新版本资产**：[`store-assets-latest`](https://github.com/beijixingxing/ugstore-store/releases/tag/store-assets-latest) 仅包含当前 `apps.json` 中各应用的最新版本 UPK（amd64 / arm64），由 GitHub Actions 在目录更新时自动同步；历史旧版本不再保留。下载地址、大小与 SHA-256 以 `apps.json` 的 `assets[]` 为准。
 
 常用字段：`appname`、`display_name`、`subtitle`、`description`、`version`、`upk_version`、`service_port`、`category`（`ai` / `network` / `utility` / `media` / `automation` / `download` / `content` / `system` / `browser` / `game`）、`platforms`、`download_urls`、`assets`（0030 起安装要求按架构登记 `sha256`/`size`）、`post_install_note`、`release_notes`、`build_source`、`install_params`；可选 `gateway_probe`。
 
