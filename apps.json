@@ -579,10 +579,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-30",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0026",
+      "upk_version": "0.1.0.0027",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.wallpaper_0.1.0.0026.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.wallpaper_0.1.0.0026.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.wallpaper_0.1.0.0027.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.wallpaper_0.1.0.0027.upk"
       },
       "service_port": 28204,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/wallpaper.png",
@@ -594,25 +594,25 @@
         "arm64"
       ],
       "post_install_note": "安装后先在应用中心「配置」里选择壁纸文件夹（可多选，会递归扫描 jpg/jpeg/png/webp/bmp/gif），保存后「停止 → 启动」一次。打开应用后在左栏底部「设置」填写 UGOS 管理员账号并保存（密码只保存不显示）；选图点「设为壁纸」即可更换桌面壁纸，也可把多张图片或整个文件夹加入轮播队列，按 1 分钟到 24 小时的间隔自动更换。壁纸按账号保存，只作用于所填管理员账号自己的桌面。",
-      "release_notes": "0.1.0.0026：移除设为壁纸页预览画面左上角的「桌面效果预览」角标，画面更干净。",
+      "release_notes": "0.1.0.0027：修复手机端无法下滑的问题：约束主区域最小高度并适配动态视口高度，壁纸库列表现在可在手机端正常滑动。",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.wallpaper_0.1.0.0026.upk",
-          "file_name": "amd64_nasync_com.beijixing.wallpaper_0.1.0.0026.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.wallpaper_0.1.0.0027.upk",
+          "file_name": "amd64_nasync_com.beijixing.wallpaper_0.1.0.0027.upk",
           "label": "amd64 安装包",
-          "size": 3318878,
-          "sha256": "dfb619c57555cdf0aafc4fe816bb06c833a6d8da529bad109c4e9dd6337bf2ab"
+          "size": 3318913,
+          "sha256": "3f3a3fa9544ea7cbe163aff6e8ecc3813120c9bfd0484b731ae112eccce17617"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.wallpaper_0.1.0.0026.upk",
-          "file_name": "arm64_nasync_com.beijixing.wallpaper_0.1.0.0026.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.wallpaper_0.1.0.0027.upk",
+          "file_name": "arm64_nasync_com.beijixing.wallpaper_0.1.0.0027.upk",
           "label": "arm64 安装包",
-          "size": 2895424,
-          "sha256": "3216b387d053191233c58dab2ae10466eb53f5d331cc7b2c0be188f8c468f7c1"
+          "size": 2895462,
+          "sha256": "ddfe482833ec1cf95f39d150b8dac4a27541e1d44d891db6a2bdcc995e629b3d"
         }
       ],
       "install_params": [
