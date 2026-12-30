@@ -277,10 +277,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2026-12-30",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0058",
+      "upk_version": "0.1.0.0059",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0058.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0058.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0059.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0059.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -296,23 +296,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0058.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0058.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0059.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0059.upk",
           "label": "amd64 安装包",
-          "size": 3870144,
-          "sha256": "fb1a7b220a117c2d7ec949d2cb41f974e29a675f8da9ade414af7e423b6437b0"
+          "size": 3873813,
+          "sha256": "7a32a20fcc1d15da09f97e60329a7ec5bed44b6b9384b1ad141a028d1c07d43d"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0058.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0058.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0059.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0059.upk",
           "label": "arm64 安装包",
-          "size": 3454182,
-          "sha256": "b91b8f3feae91582d1aaed0614a2ade7ab48dbbb204c9b232952bd3fea618ac6"
+          "size": 3457868,
+          "sha256": "1c39c41f99d50672317471ac212e735a6b5080d46a5f006a283012c3c46a667b"
         }
       ],
-      "release_notes": "0058 更新：\n- 推荐位改为智能推荐：优先展示未安装且可安装的应用，其次为可更新应用，并按下载次数、更新时间排序；不再固定展示目录第一项，也不会推荐商店自身；有编辑精选时仍优先展示精选。\n- 详情页「打开 / 卸载应用 / 启动 / 重启」按钮尺寸统一（高度 40px、字号 13px）。\n- 首页移除冗余的「在应用库中筛选 →」入口。\n- 包含 0057 版本及全部此前改进。"
+      "release_notes": "0059 更新：\n- 搜索输入加入防抖，只刷新当前列表，输入更流畅；空结果提供「清除搜索与筛选」按钮。\n- 首页推荐位在安装/更新过程中显示实时进度并禁用重复点击；应用卡片新增「已安装 / 可更新」状态标记。\n- 未配置管理员账号时增加提示条与「去设置」入口；移动端引导文案与「更多」菜单提示同步优化。\n- 任务页启动即可显示进行中任务角标，轮询时不再打断列表焦点；删除任务记录前增加确认。\n- 支持页面地址刷新后保持当前视图（含应用详情）、详情关联应用返回上一页；排序与「隐藏已安装」偏好会记住。\n- 「全部更新」增加确认并提示失败应用；安装参数弹窗展示应用版本/大小摘要。\n- 设置中自动更新时间改为时间选择器，清除凭据移入账号面板危险区域。\n- 加载骨架屏、任务/设置界面可访问性与触控命中区进一步优化。\n- 包含 0058 版本及全部此前改进。"
     },
     {
       "appname": "com.beijixing.sillytavern",
