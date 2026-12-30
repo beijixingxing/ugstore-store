@@ -5,6 +5,8 @@ UGStore 是面向 UGOS Pro 的第三方应用商店。外部开发者有两种�
 1. **自定义目录源（无需审核）**：自己托管一份 `apps.json`，用户在商店侧栏「设置」的「自定义目录源」里添加该地址即可看到并安装。适合自用、测试或小范围分发。
 2. **官方目录收录（GitHub PR 审核一次）**：首次上架时在官方仓库 `apps.json` 的 `sources` 中登记你的应用源和应用 ID，提 PR 经审核合并后，所有用户默认可见；以后发新版只改你自己的 `apps.json`，商店刷新自动拉取，无需再提 PR。
 
+> 说明：根 `apps.json` 中现有的官方应用由维护者直接维护；外部开发者一律通过下面的 `sources` 方式登记，不需要改官方内联条目。
+
 ## 一、应用源（`apps.json`）格式
 
 应用源可以托管在任意公开可访问的 HTTPS 地址（GitHub raw、Gitee raw 或其他静态托管均可），顶层为：
@@ -125,7 +127,7 @@ UGStore 是面向 UGOS Pro 的第三方应用商店。外部开发者有两种�
 
 ## 三、开发要求与自测
 
-> 本仓库 PR 会自动运行校验器自测与 `scripts/validate_catalog.py apps.json --check-remote`，校验目录结构、分类、按架构 SHA-256、下载链接与登记源；字段定义可参考 [`apps.schema.json`](apps.schema.json)。提交前可在本地执行：
+> 本仓库 PR 会自动运行校验器自测与 `scripts/validate_catalog.py apps.json --check-remote`，校验目录结构、分类、按架构 SHA-256、下载链接与登记源；字段定义可参考 [`apps.schema.json`](apps.schema.json)。校验器默认拒绝登记源/下载链接指向 loopback、私网或链路本地地址（本地测试可显式加 `--allow-private`）。提交前可在本地执行：
 > ```bash
 > python3 -m unittest discover -s scripts -p "test_*.py" -v
 > python3 scripts/validate_catalog.py apps.json --check-remote

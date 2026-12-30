@@ -18,10 +18,10 @@ UG store 的官方目录源。
 | **道理鱼音乐** | `com.beijixing.daoliyu` | 1.0.6.0007 | media | amd64 / arm64 | 私有音乐管理系统：音乐库扫描与标签整理、专辑/歌手/歌单、歌词、有声书、音乐视频，在线转码与串流。 |
 | **Magpie** | `com.beijixing.magpie` | 0.1.0.0007 | ai | amd64 / arm64 | AI 计划池网关：把多家 AI 订阅 / API Key 聚合成一个本地网关，配额用尽自动切换，带 Web 面板管理供应商、路由组、用量与网关 Key。 |
 | **红果短剧** | `com.beijixing.hongguo` | 0.22.0.0002 | media | amd64 / arm64 | 红果短剧网页版：在 NAS 桌面窗口内浏览、播放与下载短剧，支持账号同步、收藏追剧、自定义 JS 数据源与下载到 NAS。非官方 UGOS 打包版（上游 hongguo-web 以 GPL-3.0 开源，仅供个人学习与自用）。 |
-| **壁纸** | `com.beijixing.wallpaper` | 0.1.0.0025 | utility | amd64 / arm64 | 管理并真正更换 UGOS 系统桌面壁纸：浏览 NAS 图片文件夹、横竖屏筛选、预览与上传、设为壁纸、定时轮播；支持显示方式、横竖屏轮播方向与定位当前壁纸。 |
+| **壁纸** | `com.beijixing.wallpaper` | 0.1.0.0027 | utility | amd64 / arm64 | 管理并真正更换 UGOS 系统桌面壁纸：浏览 NAS 上的图片文件夹、点开看大图、挑选多张图片或整个文件夹加入轮播队列，按设定间隔自动换壁纸；需在应用内设置填写 UGOS 管理员账号。 |
 | **x.erp 进销存** | `com.beijixing.xerp` | 3.1.1.0001 | utility | amd64 / arm64 | 轻量级 ERP：商品与库存、销售采购、往来财务、人事报表，支持多账套、多仓库、角色权限与开放 API；数据保存在 NAS 本地 SQLite 并每日自动备份。非官方 UGOS 打包版（上游 x.erp 以 AGPL-3.0 开源）。 |
 
-每个应用的图标见 [`icons/`](icons/)（`<appname 末段>.png`）。
+每个应用的图标见 [`icons/`](icons/)（多数为 `<appname 末段>.png`；UG Store 使用版本化文件名 `ugstore-0053.png`，内容与 `ugstore.png` 相同）。当前 14 个应用由维护者直接维护在根 `apps.json`；外部开发者可通过 `sources` 登记自己的应用源，流程见 [`DEVELOPERS.md`](DEVELOPERS.md)。
 
 ## 仓库内容
 
@@ -30,7 +30,7 @@ UG store 的官方目录源。
 - [`DEVELOPERS.md`](DEVELOPERS.md)：开发者接入与上架流程。初次上架通过 PR 将应用源登记到 `apps.json` 的 `sources`，后续版本由开发者更新自己的 `apps.json` 自动生效，无需重复提 PR。
 - [`apps.schema.json`](apps.schema.json)：目录 JSON Schema（编辑器校验与字段说明）。
 - [`scripts/validate_catalog.py`](scripts/validate_catalog.py)：本地/CI 校验脚本；[`SECURITY.md`](SECURITY.md) 说明安全问题报告方式。
-- **Release 资产**：[`store-assets-0037`](https://github.com/beijixingxing/ugstore-store/releases/tag/store-assets-0037) 存放已上架 13 个应用的双架构（amd64 / arm64）UPK 安装包，文件名与 `apps.json` 的 `assets[].url` 对应。
+- **历史 Release 归档**：[`store-assets-0037`](https://github.com/beijixingxing/ugstore-store/releases/tag/store-assets-0037) 是早期版本归档（仅含当时 8 个应用的旧版 UPK，与当前目录版本不同步）。当前各应用的下载地址、大小与 SHA-256 一律以 `apps.json` 的 `assets[]` 为准。
 
 常用字段：`appname`、`display_name`、`subtitle`、`description`、`version`、`upk_version`、`service_port`、`category`（`ai` / `network` / `utility` / `media` / `automation` / `download` / `content` / `system` / `browser` / `game`）、`platforms`、`download_urls`、`assets`（0030 起安装要求按架构登记 `sha256`/`size`）、`post_install_note`、`release_notes`、`build_source`、`install_params`；可选 `gateway_probe`。
 

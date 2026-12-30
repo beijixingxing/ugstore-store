@@ -102,13 +102,42 @@ class CatalogValidatorTests(unittest.TestCase):
             "sources": [{"url": server.url("/remote.json"), "appnames": ["com.example.remote"]}],
         }
         errors = []
-        vc.validate_catalog(data, errors, check_remote=True)
+        vc.validate_catalog(data, errors, check_remote=True, allow_private=True)
         self.assertEqual(errors, [])
 
         data["sources"][0]["appnames"] = ["com.example.missing"]
         errors = []
-        vc.validate_catalog(data, errors, check_remote=True)
+        vc.validate_catalog(data, errors, check_remote=True, allow_private=True)
         self.assertTrue(any("does not contain appname" in e for e in errors), errors)
+
+    def test_private_remote_blocked_by_default(self):
+        good = good_app("com.example.remote")
+        remote_bytes = json.dumps({"apps": [good]}).encode()
+        server = LocalServer({"/remote.json": remote_bytes})
+        self.addCleanup(server.close)
+        data = {
+            "apps": [good_app()],
+            "sources": [{"url": server.url("/remote.json"), "appnames": ["com.example.remote"]}],
+        }
+        errors = []
+        vc.validate_catalog(data, errors, check_remote=True)
+        self.assertTrue(any("non-public" in e for e in errors), errors)
+
+    def test_assets_required_and_unknown_fields_rejected(self):
+        app = good_app()
+        del app["assets"]
+        app["unexpected"] = 1
+        errors = []
+        vc.validate_catalog({"apps": [app]}, errors)
+        joined = "\n".join(errors)
+        self.assertIn("assets is required", joined)
+        self.assertIn("unknown field 'unexpected'", joined)
+
+        app2 = good_app()
+        app2["assets"][0]["bad"] = True
+        errors = []
+        vc.validate_catalog({"apps": [app2]}, errors)
+        self.assertIn("unknown field 'bad'", "\n".join(errors))
 
     def test_check_assets_download_verification(self):
         payload = b"real-upk-content-for-test"
@@ -119,19 +148,19 @@ class CatalogValidatorTests(unittest.TestCase):
         app["assets"][0]["size"] = len(payload)
         app["assets"][0]["sha256"] = hashlib.sha256(payload).hexdigest()
         errors = []
-        vc.validate_catalog({"apps": [app]}, errors, check_assets=True)
+        vc.validate_catalog({"apps": [app]}, errors, check_assets=True, allow_private=True)
         self.assertEqual(errors, [])
 
         bad_sha = json.loads(json.dumps(app))
         bad_sha["assets"][0]["sha256"] = "0" * 64
         errors = []
-        vc.validate_catalog({"apps": [bad_sha]}, errors, check_assets=True)
+        vc.validate_catalog({"apps": [bad_sha]}, errors, check_assets=True, allow_private=True)
         self.assertTrue(any("sha256 mismatch" in e for e in errors), errors)
 
         bad_size = json.loads(json.dumps(app))
         bad_size["assets"][0]["size"] = len(payload) + 1
         errors = []
-        vc.validate_catalog({"apps": [bad_size]}, errors, check_assets=True)
+        vc.validate_catalog({"apps": [bad_size]}, errors, check_assets=True, allow_private=True)
         self.assertTrue(any("size" in e for e in errors), errors)
 
     def test_only_app_filter(self):
