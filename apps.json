@@ -686,5 +686,12 @@
       ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/kaixin88/qidianpansou/main/ugos/ugstore/apps.json",
+      "appnames": [
+        "com.qidian.pansou"
+      ]
+    }
+  ]
 }
