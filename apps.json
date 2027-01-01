@@ -793,6 +793,63 @@
           "description": "下载与整理后的歌曲保存到这里（同时也是本地曲库目录）。留空时自动使用应用中心「添加文件夹」授权的目录，都没有则使用应用自己的数据目录（data/music）。修改后请在应用中心「停止 → 启动」一次生效。"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.zcode",
+      "display_name": "ZCode 工作台",
+      "subtitle": "NAS 上的 ZCode AI 编程工作台：官方渲染层 + 官方运行时",
+      "description": "在 NAS 上运行的完整 ZCode 工作台（官方 4.2.4 渲染层 + 官方运行时）：浏览器或手机打开即可对话、派发任务、浏览工作区；应用内登录 Z.AI / BigModel，代码、登录凭据与会话都保存在 NAS 本地数据目录。仅管理员可用；内置 zcode-webui 中间件（多工作区、跨站请求校验），应用更新请通过 UGStore 进行。",
+      "homepage_url": "https://zcode.z.ai",
+      "updated_at": "2027-01-02",
+      "version": "0.1.0",
+      "upk_version": "0.1.0.0006",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.zcode_0.1.0.0006.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.zcode_0.1.0.0006.upk"
+      },
+      "service_port": 28192,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/zcode.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "ai",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "post_install_note": "安装后从应用中心打开「ZCode 工作台」桌面窗口（inner，端口 28192，仅管理员可用）。\n首次使用在应用内登录 Z.AI / BigModel（浏览器授权登录或 API key），登录凭据与会话保存在 NAS 数据目录（$DATA/zcode-home、$DATA/webui）。\n可在应用中心「配置」里选择「工作区文件夹」（可多选，首个为默认工作区）与可选的「出网代理」（如 http://192.168.1.2:7890）；修改后请「停止 → 启动」一次生效。\n应用内「检查更新」只显示当前版本，升级请通过 UGStore 进行（应用内不替换官方组件）。",
+      "release_notes": "0.1.0.0006：升级 ZCode 4.0.0 → 4.2.4、zcode-webui 0.10.0 → 0.11.1；双架构（amd64 / arm64）；启动方式改为包内 Node 22 + preload（不依赖文本 shell 启动脚本）；新增「出网代理」参数（webui / host / agent / OAuth 生效）；「工作区文件夹」支持多选并在文件选择器中列出全部工作区；「检查更新」改为包管理模式并提示通过 UGStore 更新；补齐跨站 Origin/Host 校验（HTTP 写操作与 WebSocket）、补全 version.json 与商店图标、清理旧版遗留的会话/凭据文件。",
+      "install_params": [
+        {
+          "key": "WORKSPACE_DIRS",
+          "name": "工作区文件夹（可选，可多选）",
+          "description": "ZCode 可读写的工作目录，可多选；首个存在的目录作为默认工作区。留空则使用应用数据目录内的 workspace。修改后请在应用中心「停止 → 启动」一次生效。"
+        },
+        {
+          "key": "ZCODE_PROXY",
+          "name": "出网代理（可选）",
+          "description": "访问 ZCode / Z.AI / BigModel 云服务与模型 API 使用的 HTTP(S) 代理，例如 http://192.168.1.2:7890。留空直连。修改后请在应用中心「停止 → 启动」一次生效。"
+        }
+      ],
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.zcode_0.1.0.0006.upk",
+          "file_name": "amd64_nasync_com.beijixing.zcode_0.1.0.0006.upk",
+          "label": "amd64 安装包",
+          "size": 159944988,
+          "sha256": "b96edba2d026ef795a687f7b62a6fdb291cf264fb785593942bcb43d28d333cf"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.zcode_0.1.0.0006.upk",
+          "file_name": "arm64_nasync_com.beijixing.zcode_0.1.0.0006.upk",
+          "label": "arm64 安装包",
+          "size": 156923320,
+          "sha256": "e9611f920c80014d14d0edf3a692f3e49b83cd5f5d0ae652ec6835a10e57dffc"
+        }
+      ]
     }
   ],
   "sources": []
