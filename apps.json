@@ -275,12 +275,12 @@
       "display_name": "UG Store",
       "description": "第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新。在商店设置填写 UGOS 管理员账号后，点击「安装 / 更新 / 卸载」直接在本机应用中心执行。",
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
-      "updated_at": "2026-12-30",
+      "updated_at": "2026-01-02",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0062",
+      "upk_version": "0.1.0.0066",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0062.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0066.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -296,23 +296,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
           "label": "amd64 安装包",
-          "size": 3878191,
-          "sha256": "db2ee9ae871170d2ec0f67547c2d0a23b16839db84a76e260cf714e28277303d"
+          "size": 3882429,
+          "sha256": "926a3f0b5a72ea7bb42517efa4747eb9f540659e6047a0be78f446d83db9acc7"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0062.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
           "label": "arm64 安装包",
-          "size": 3462812,
-          "sha256": "3222ef99a13f90152d0660d4321da41f25745b8bb609785a8f49da56feecb389"
+          "size": 3467091,
+          "sha256": "98082024257754de4dc6b4c3cdff590e62fc85eb56f7944b8494a7e405d34a6e"
         }
       ],
-      "release_notes": "0062 更新：\n- 修复已安装的第三方应用与 Docker 应用（如网络监控 NetMon、Fluxor 等）被误判为未安装的问题：改为以本机应用中心的应用详情状态为准读取安装状态、已安装版本与运行状态，安装完成后可正确转为已安装并可打开，不再长时间显示安装中或回退为需要安装。\n- 修复应用中心明确返回未安装时，仍因内部服务端口被占用而被误判为已安装的问题。\n- 包含 0060 版本及全部此前改进。"
+      "release_notes": "0066 更新：\n- 修复应用卡片底部在较窄宽度下，下载进度按钮（如「下载 42%」「上传 2/5」）会遮盖「可更新」状态与「已下载 N 次」文字的问题：空间不足时按钮自动换行到下一行并右对齐。\n- 包含 0065 版本及全部此前改进（批量卸载权限预检、安装取消时机、自动更新策略保存、版本探测等）。"
     },
     {
       "appname": "com.beijixing.sillytavern",
