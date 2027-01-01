@@ -687,19 +687,19 @@
     },
     {
       "appname": "com.beijixing.magicresume",
-      "display_name": "Magic Resume 简历",
+      "display_name": "魔方简历",
       "subtitle": "中文界面、实时预览的 AI 简历编辑器",
       "description": "中文界面、实时预览的 AI 简历编辑器：多套模板、深色模式、导出 PDF/长图/Markdown、AI 润色与语法检查、PDF 简历导入。支持 OpenAI、Gemini、Anthropic、DeepSeek、通义千问、豆包等任意服务商 API Key。简历与 AI 服务配置自动保存到 NAS 数据目录（应用中心「数据目录」参数，resumes/*.json、ai-config.json），换浏览器或换设备也能看到同一份简历与配置，应用更新后不会丢失。",
       "homepage_url": "https://github.com/JOYCEQL/magic-resume",
-      "updated_at": "2027-01-01",
+      "updated_at": "2027-01-02",
       "version": "2.0.15",
-      "upk_version": "2.0.15.0011",
+      "upk_version": "2.0.15.0012",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magicresume_2.0.15.0011.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magicresume_2.0.15.0011.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magicresume_2.0.15.0012.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magicresume_2.0.15.0012.upk"
       },
       "service_port": 28208,
-      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/magicresume.png",
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/magicresume-0012.png",
       "download_count": 0,
       "app_type": "native",
       "category": "utility",
@@ -707,26 +707,26 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "安装后从应用中心打开「Magic Resume 简历」桌面窗口（inner，端口 28208）。\n简历与 AI 服务配置自动保存到 NAS 数据目录（应用中心「配置」->「数据目录」，留空为应用默认数据目录）：简历在 <数据目录>/resumes/<id>.json，AI 服务配置（含 API Key）在 <数据目录>/ai-config.json，可直接备份；换浏览器或换设备也能看到同一份简历与配置，应用更新后配置不会丢失。\nAI 功能在应用内「AI服务商」里填写任意服务商 API Key；OpenAI/Gemini/Anthropic 如需代理，可在应用中心「配置」里填写 MAGICRESUME_AI_PROXY 后停止/启动一次。\n远端 PDF 导出已禁用（简历不出 NAS），请用浏览器打印或导出长图。",
-      "release_notes": "2.0.15.0011：移除简历列表页顶部「已保存到 NAS · 去查看」提示条（NAS 存储是常态，提示条属噪音）；仅保留 NAS 数据目录不可用时的红色告警。其余同 0010：AI 面试助手各入口直接新标签页打开合作伙伴真实外链。",
+      "post_install_note": "安装后从应用中心打开「魔方简历」桌面窗口（inner，端口 28208）。\n简历与 AI 服务配置自动保存到 NAS 数据目录（应用中心「配置」->「数据目录」，留空为应用默认数据目录）：简历在 <数据目录>/resumes/<id>.json，AI 服务配置（含 API Key）在 <数据目录>/ai-config.json，可直接备份；换浏览器或换设备也能看到同一份简历与配置，应用更新后配置不会丢失。\nAI 功能在应用内「AI服务商」里填写任意服务商 API Key；OpenAI/Gemini/Anthropic 如需代理，可在应用中心「配置」里填写 MAGICRESUME_AI_PROXY 后停止/启动一次。\n远端 PDF 导出已禁用（简历不出 NAS），请用浏览器打印或导出长图。",
+      "release_notes": "2.0.15.0012：应用名称改为中文「魔方简历」（应用中心、商店与窗口标题）；应用图标改用官方新 logo；其余同 0011。",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magicresume_2.0.15.0011.upk",
-          "file_name": "amd64_nasync_com.beijixing.magicresume_2.0.15.0011.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.magicresume_2.0.15.0012.upk",
+          "file_name": "amd64_nasync_com.beijixing.magicresume_2.0.15.0012.upk",
           "label": "amd64 安装包",
-          "size": 128562969,
-          "sha256": "cd1e7f3059cf642a7bfb33d0ea619c1afc1b45ad9521ad3611d6ee1bc954cd89"
+          "size": 128614204,
+          "sha256": "5fbe3cfaad6efe5aa5379dc5bd34a48200568017e56ba198d7d4a2c69a02b8d5"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magicresume_2.0.15.0011.upk",
-          "file_name": "arm64_nasync_com.beijixing.magicresume_2.0.15.0011.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.magicresume_2.0.15.0012.upk",
+          "file_name": "arm64_nasync_com.beijixing.magicresume_2.0.15.0012.upk",
           "label": "arm64 安装包",
-          "size": 127547610,
-          "sha256": "8fd7a1b3a1cb370547d1a51a0ee29cb110413256e4f96c4f09a5bf762d402ccc"
+          "size": 127598760,
+          "sha256": "1ba350a82e5ff4ed659792e4ad3fd2e606d08dafe8f056dda8fd71bbabb016d0"
         }
       ],
       "install_params": [
