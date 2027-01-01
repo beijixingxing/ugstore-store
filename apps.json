@@ -741,6 +741,58 @@
           "description": "调用 OpenAI / Gemini / Anthropic 时使用的代理，例如 http://192.168.0.112:7890。DeepSeek、通义千问、豆包可直连，留空即可。修改后请在应用中心「停止 → 启动」一次生效。"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.musicdock",
+      "display_name": "音乐坞 MusicDock",
+      "subtitle": "多音源聚合音乐播放器与下载器，NAS 上的音乐坞",
+      "description": "多音源聚合音乐播放器与下载器：网易云、酷我、5sing、Audius、ccMixter、维基共享、Jamendo、FMA 等音源并行搜索、逐源流式返回；无损优先下载，自动写入封面、歌手、专辑与歌词；支持下载队列与实时进度、本地曲库（在线播放）、公开歌单导入与同步歌词。桌面窗口内直接使用，下载目录可在应用中心「配置」中选择。",
+      "homepage_url": "https://github.com/HRuiCcc/RuiC-MusicDock",
+      "updated_at": "2027-01-01",
+      "version": "2.1.1",
+      "upk_version": "2.1.1.0005",
+      "service_port": 28212,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/musicdock.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "media",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.musicdock_2.1.1.0005.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.musicdock_2.1.1.0005.upk"
+      },
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.musicdock_2.1.1.0005.upk",
+          "file_name": "amd64_nasync_com.beijixing.musicdock_2.1.1.0005.upk",
+          "label": "amd64 安装包",
+          "size": 7631221,
+          "sha256": "0b7d57cde8c3ecc6853ff3b5f90bc647c26f58bfbab83201b7d844f62ccbddd7"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.musicdock_2.1.1.0005.upk",
+          "file_name": "arm64_nasync_com.beijixing.musicdock_2.1.1.0005.upk",
+          "label": "arm64 安装包",
+          "size": 7490165,
+          "sha256": "62da259c2f8800c466890817a9921b653e373fa4a5287354597336466b1469d0"
+        }
+      ],
+      "release_notes": "2.1.1.0005：下载改为每首歌保存到独立文件夹（以「歌名 - 歌手」命名，音频、歌词 .lrc、封面图同放该文件夹，歌名在前、多位歌手时也优先保留歌名，重名自动追加序号；删歌时同步清理已清空的歌曲文件夹，且绝不删除下载目录本身；歌名/歌手为空时不再出现多余分隔符）；「在文件夹中显示」直接定位到单曲文件夹（不受曲库数量限制）；包含 0002 修复：App Center「添加文件夹」授权目录自动作为下载目录、「打开下载目录 / 在文件夹中显示」改为调用 UGOS 文件管理器定位；基于 RuiC-MusicDock v2.1.1（MIT 许可）；双架构（amd64 / arm64）。",
+      "post_install_note": "安装后从应用中心打开「音乐坞 MusicDock」桌面窗口（inner，端口 28212）。\n在应用中心为本应用「添加文件夹」授权的目录会自动作为下载目录与本地曲库目录（真实路径如 /volume1/Music/音乐）；\n每首下载的歌曲保存在以「歌名 - 歌手」命名的独立文件夹内（音频 + 歌词 + 封面），重名追加 (1)；\n也可在应用中心 → 本应用「配置」里填写「音乐保存文件夹」，修改后在应用中心「停止 → 启动」一次生效。\n「打开下载目录 / 在文件夹中显示」会拉起 NAS 文件管理器并定位到对应目录或歌曲所在文件夹。\n「扫码登录」在 NAS 上改为新标签页打开平台官网，可复制网易云、QQ 音乐或酷我的公开歌单链接，回到音乐坞「导入歌单」。",
+      "install_params": [
+        {
+          "key": "MUSICDOCK_DOWNLOAD_DIR",
+          "name": "音乐保存文件夹（可选）",
+          "description": "下载与整理后的歌曲保存到这里（同时也是本地曲库目录）。留空时自动使用应用中心「添加文件夹」授权的目录，都没有则使用应用自己的数据目录（data/music）。修改后请在应用中心「停止 → 启动」一次生效。"
+        }
+      ]
     }
   ],
   "sources": []
