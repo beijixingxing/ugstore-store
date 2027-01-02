@@ -277,10 +277,10 @@
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
       "updated_at": "2027-01-02",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0067",
+      "upk_version": "0.1.0.0068",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0067.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0068.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0068.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -296,23 +296,23 @@
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0068.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0068.upk",
           "label": "amd64 安装包",
-          "size": 3884166,
-          "sha256": "12d15ef899b8a946f7a03b84b8291a2c939d03f9396962816bca93c15436558c"
+          "size": 3884691,
+          "sha256": "f55b1d20c068c2686804538347a0507a04a785d0f2d374f6e53ebd07230bd68c"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0068.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0068.upk",
           "label": "arm64 安装包",
-          "size": 3467968,
-          "sha256": "80557f6ef7c20d2412957f4feff427762773272c8dc15f192b1ce9069c4c212b"
+          "size": 3468283,
+          "sha256": "0187c75e468270042a96b737137d46f991911bdfcf57b3d9ad222084cff75f06"
         }
       ],
-      "release_notes": "0067 更新：\n- 修复通过本商店安装新应用时未遵循应用中心「设置 → 默认存储位置」的问题：现在新装应用会安装到您设置的默认存储位置（与应用中心安装界面一致）；未设置（每次询问）或该位置不可用时保持原有行为；更新已有应用不会改变其安装位置。\n- 包含 0066 版本及全部此前改进（应用卡片底部窄宽度换行修复、批量卸载权限预检、安装取消时机、自动更新策略保存、版本探测等）。"
+      "release_notes": "0068 更新：\n- 优化安装包下载速度：解析域名后优先使用 IPv4 公网节点（IPv6 保留为后备），避免双栈网络下分配到低速 IPv6 CDN 节点导致的下载缓慢（实测下载从约 30–80 KB/s 提升到约 1.5–2 MB/s）。\n- 修复保存 UGOS 管理员账号/端口后已安装应用运行状态可能短暂显示旧值的问题（保存设置后立即刷新安装状态缓存）。\n- 包含 0067 版本及全部此前改进（新装应用遵循应用中心默认存储位置、卡片底部换行修复、批量卸载权限预检等）。"
     },
     {
       "appname": "com.beijixing.sillytavern",
