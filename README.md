@@ -24,8 +24,9 @@ UG store 的官方目录源。
 | **音乐坞 MusicDock** | `com.beijixing.musicdock` | 2.1.1.0005 | media | amd64 / arm64 | 多音源聚合音乐播放器与下载器：网易云、酷我、5sing、Audius 等音源并行搜索，无损优先下载并写入封面、歌手、专辑与歌词，每首歌独立文件夹（歌名 - 歌手）；支持下载队列、本地曲库、公开歌单导入与同步歌词。 |
 | **Motrix 下载器** | `com.beijixing.motrix` | 2.7.3.0008 | utility | amd64 / arm64 | 全功能下载管理器（HTTP/FTP/BitTorrent/磁力），aria2 内核，中文界面桌面窗口直接使用；下载保存到 NAS，支持限速、选种子文件、定时任务、浏览器扩展与插件。非官方 UGOS 打包版。 |
 | **ZCode 工作台** | `com.beijixing.zcode` | 0.1.0.0006 | ai | amd64 / arm64 | 在 NAS 上运行的 ZCode 4.2.4 AI 编程工作台（官方渲染层 + 官方运行时）：浏览器或手机打开即可对话、派发任务、浏览工作区，应用内登录 Z.AI / BigModel；支持多工作区与出网代理，仅管理员可用。非官方 UGOS 打包版（上游 ZCode 闭源）。 |
+| **Readest Lite 阅读器** | `com.beijixing.readestlite` | 8.23.4.0011 | media | amd64 / arm64 | 自托管电子书阅读器：EPUB/PDF/MOBI/AZW3、书库与阅读进度同步、批注笔记、词典翻译、TTS 朗读、OPDS 书源与收件箱；无边框自绘窗口，数据保存在 NAS 本地。非官方 UGOS 打包版（上游 AGPL-3.0 开源）。 |
 
-每个应用的图标见 [`icons/`](icons/)（多数为 `<appname 末段>.png`；UG Store 使用版本化文件名 `ugstore-0053.png`，内容与 `ugstore.png` 相同）。当前 18 个应用由维护者直接维护在根 `apps.json`；外部开发者可通过 `sources` 登记自己的应用源，流程见 [`DEVELOPERS.md`](DEVELOPERS.md)。
+每个应用的图标见 [`icons/`](icons/)（多数为 `<appname 末段>.png`；UG Store 使用版本化文件名 `ugstore-0053.png`，内容与 `ugstore.png` 相同）。当前 19 个应用由维护者直接维护在根 `apps.json`；外部开发者可通过 `sources` 登记自己的应用源，流程见 [`DEVELOPERS.md`](DEVELOPERS.md)。
 
 ## 仓库内容
 

@@ -907,6 +907,51 @@
           "sha256": "8713c6a538773bdf39e1ce1371ef90983948b331bf35c26d0ecc5109952fc2ab"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.readestlite",
+      "display_name": "Readest Lite 阅读器",
+      "subtitle": "自托管电子书阅读器（EPUB/PDF/MOBI/AZW3）",
+      "description": "自托管的电子书阅读器：支持 EPUB、PDF、MOBI、AZW3 等格式，书库与阅读进度同步、批注笔记、词典翻译、TTS 朗读、OPDS 书源与 Send-to-Readest 收件箱。数据全部保存在 NAS 本地；首次打开使用应用内管理员账号登录（可在应用中心「配置」设置管理员邮箱与密码，密码留空时首次启动随机生成并写入数据目录 admin-password.txt）。非官方 UGOS 打包版（上游 Readest Lite 以 AGPL-3.0 开源）。",
+      "homepage_url": "https://github.com/cshdotcom/readest-lite",
+      "updated_at": "2027-01-03",
+      "version": "8.23.4",
+      "upk_version": "8.23.4.0011",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.readestlite_8.23.4.0011.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.readestlite_8.23.4.0011.upk"
+      },
+      "service_port": 28211,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/readestlite.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "media",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.readestlite_8.23.4.0011.upk",
+          "file_name": "amd64_nasync_com.beijixing.readestlite_8.23.4.0011.upk",
+          "label": "amd64 安装包",
+          "size": 112064140,
+          "sha256": "7726f4a981f6d0d5711efb0a177acd7904e96bf7fe9f82e4b062ef32fb30b30e"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.readestlite_8.23.4.0011.upk",
+          "file_name": "arm64_nasync_com.beijixing.readestlite_8.23.4.0011.upk",
+          "label": "arm64 安装包",
+          "size": 110240915,
+          "sha256": "bea9a490c58055b0ffec65f51898e9c366f30801a9030d0915e05f1336a95cb6"
+        }
+      ],
+      "post_install_note": "首次打开前建议在应用中心本应用「配置」里填写管理员邮箱与管理员密码（也可留空：管理员邮箱默认 admin@local.readest，密码首次启动随机生成并写入数据目录 admin-password.txt；日志会给出文件路径）。可同时配置数据目录。修改配置后请在应用中心「停止 → 启动」一次生效，然后打开应用使用该账号登录。支持 EPUB/PDF/MOBI/AZW3，书库、进度与书籍文件均保存在 NAS 本地；支持 amd64 与 arm64。",
+      "release_notes": "8.23.4.0011：\n- 修复书架上点击书籍提示「下载失败」的问题（下载签名地址改为同源相对地址，兼容 UGOS 桌面窗口转发）。\n- 修复更新或重新登录后书架加载异常：同步时自动补全书籍上传标记，书籍可从 NAS 自动恢复。\n- 隐藏系统标题区，采用无边框自绘透明窗口与自绘主题背景。\n- 修复字体切换无效（同源字体代理 + 内置思源宋体 CN 字库）。\n- 修复语音朗读不可用（适配新版 Edge TTS 校验并通过 NAS 本地代理合成，支持中英文语音）。\n- 修复登录后窗口黑屏（统一尾斜杠路由）。\n- 支持 EPUB / PDF / MOBI / AZW3、多端进度同步、批注、词典、OPDS 与收件箱；双架构（amd64 / arm64）。"
     }
   ],
   "sources": []
