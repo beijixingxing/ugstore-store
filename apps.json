@@ -850,6 +850,63 @@
           "sha256": "e9611f920c80014d14d0edf3a692f3e49b83cd5f5d0ae652ec6835a10e57dffc"
         }
       ]
+    },
+    {
+      "appname": "com.beijixing.motrix",
+      "display_name": "Motrix 下载器",
+      "subtitle": "全功能下载管理器 · HTTP / BT / 磁力",
+      "description": "在 NAS 上运行的全功能下载管理器：支持 HTTP / FTP / BitTorrent / 磁力链接，aria2 内核，中文界面在 UGOS 桌面窗口内直接使用——查看实时进度、限速、选择种子内文件、定时任务、浏览器扩展、命令行与插件；下载文件和任务数据都保存在 NAS。应用中心「添加文件夹」授权的共享文件夹会自动成为默认下载目录。原生二进制，无需 Docker。非官方 UGOS 打包版（上游 Motrix 以 MIT 开源）。",
+      "homepage_url": "https://github.com/agalwood/Motrix",
+      "updated_at": "2027-01-03",
+      "version": "2.7.3",
+      "upk_version": "2.7.3.0007",
+      "download_urls": {
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.motrix_2.7.3.0007.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.motrix_2.7.3.0007.upk"
+      },
+      "service_port": 28221,
+      "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/motrix.png",
+      "download_count": 0,
+      "app_type": "native",
+      "category": "utility",
+      "platforms": [
+        "amd64",
+        "arm64"
+      ],
+      "install_params": [
+        {
+          "key": "MOTRIX_DATA_DIR",
+          "name": "数据目录",
+          "description": "存放任务数据库、设置、aria2 会话与插件的文件夹，留空使用应用自己的数据目录（推荐）。修改后请在应用中心「停止 → 启动」一次生效。"
+        },
+        {
+          "key": "MOTRIX_DOWNLOAD_DIR",
+          "name": "下载保存目录",
+          "description": "下载文件保存到 NAS 的哪个文件夹，留空依次使用应用中心「添加文件夹」授权的共享文件夹或应用数据目录下的 downloads。建议选择空间充足的共享文件夹。修改后请在应用中心「停止 → 启动」一次生效。"
+        }
+      ],
+      "post_install_note": "从 UGOS 桌面打开应用会自动进入中文界面，无需手动登录（仅管理员可用）。下载目录优先使用应用中心「添加文件夹」授权的共享文件夹（添加后在应用中心「停止 → 启动」一次生效），也可在应用中心「配置 → 下载保存目录」指定；新增任务用界面左上角「+」或 Ctrl+N（BT/种子 Ctrl+Shift+N、打开种子文件 Ctrl+O）。单实例共享（与上游 NAS 包一致）；内置 aria2c 为 GPL-2.0 开源二进制；本包为非官方 UGOS 打包版。",
+      "release_notes": "2.7.3.0007：首个正式版（amd64+arm64）。基于 Motrix 2.7.3 无头服务端（官方 fnOS 包载荷，内含 Node 24.18.0、aria2c 与文件收尾助手），原生二进制、无 Docker。无边框自绘圆角透明窗口（顶栏可拖拽/双击最大化，窗口按钮融入顶栏）；应用中心「添加文件夹」自动作为默认下载保存目录；打开即用无需登录；修复 UGOS 沙箱下 aria2 引擎反复退出；支持 HTTP/FTP/BitTorrent/磁力、限速、选种子文件、定时任务、浏览器扩展/CLI/插件。",
+      "assets": [
+        {
+          "kind": "upk",
+          "platform": "amd64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.motrix_2.7.3.0007.upk",
+          "file_name": "amd64_nasync_com.beijixing.motrix_2.7.3.0007.upk",
+          "label": "amd64 安装包",
+          "size": 49209137,
+          "sha256": "2f42308599737747d63524f532d462cf47f03174f6607c4eaac212449d3c0484"
+        },
+        {
+          "kind": "upk",
+          "platform": "arm64",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.motrix_2.7.3.0007.upk",
+          "file_name": "arm64_nasync_com.beijixing.motrix_2.7.3.0007.upk",
+          "label": "arm64 安装包",
+          "size": 47877037,
+          "sha256": "502b669f85025ba805a1eb72595c174d9b4563ec2cd8a064d99bfc60bb3127d6"
+        }
+      ]
     }
   ],
   "sources": []
