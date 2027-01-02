@@ -275,12 +275,12 @@
       "display_name": "UG Store",
       "description": "第三方应用商店：浏览应用目录、查看本机已安装应用与可用更新。在商店设置填写 UGOS 管理员账号后，点击「安装 / 更新 / 卸载」直接在本机应用中心执行。",
       "homepage_url": "https://github.com/beijixingxing/ugstore-store",
-      "updated_at": "2026-01-02",
+      "updated_at": "2027-01-02",
       "version": "0.1.0",
-      "upk_version": "0.1.0.0066",
+      "upk_version": "0.1.0.0067",
       "download_urls": {
-        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
-        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0066.upk"
+        "amd64": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
+        "arm64": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0067.upk"
       },
       "service_port": 28198,
       "icon_url": "https://raw.githubusercontent.com/beijixingxing/ugstore-store/main/icons/ugstore-0053.png",
@@ -290,29 +290,29 @@
         "amd64",
         "arm64"
       ],
-      "post_install_note": "首次使用请在左侧栏底部「设置」中填写 UGOS 管理员账号与密码；「安装 / 更新 / 卸载」由本机应用中心执行。",
+      "post_install_note": "首次使用请在左侧栏底部「设置」中填写 UGOS 管理员账号与密码；「安装 / 更新 / 卸载」由本机应用中心执行；新装应用会遵循应用中心「设置 → 默认存储位置」。",
       "subtitle": "第三方应用商店",
       "assets": [
         {
           "kind": "upk",
           "platform": "amd64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
-          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/amd64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
+          "file_name": "amd64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
           "label": "amd64 安装包",
-          "size": 3882429,
-          "sha256": "926a3f0b5a72ea7bb42517efa4747eb9f540659e6047a0be78f446d83db9acc7"
+          "size": 3884166,
+          "sha256": "12d15ef899b8a946f7a03b84b8291a2c939d03f9396962816bca93c15436558c"
         },
         {
           "kind": "upk",
           "platform": "arm64",
-          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
-          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0066.upk",
+          "url": "https://ugapps.beijixing.chat/dev/upk/arm64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
+          "file_name": "arm64_nasync_com.beijixing.ugstore_0.1.0.0067.upk",
           "label": "arm64 安装包",
-          "size": 3467091,
-          "sha256": "98082024257754de4dc6b4c3cdff590e62fc85eb56f7944b8494a7e405d34a6e"
+          "size": 3467968,
+          "sha256": "80557f6ef7c20d2412957f4feff427762773272c8dc15f192b1ce9069c4c212b"
         }
       ],
-      "release_notes": "0066 更新：\n- 修复应用卡片底部在较窄宽度下，下载进度按钮（如「下载 42%」「上传 2/5」）会遮盖「可更新」状态与「已下载 N 次」文字的问题：空间不足时按钮自动换行到下一行并右对齐。\n- 包含 0065 版本及全部此前改进（批量卸载权限预检、安装取消时机、自动更新策略保存、版本探测等）。"
+      "release_notes": "0067 更新：\n- 修复通过本商店安装新应用时未遵循应用中心「设置 → 默认存储位置」的问题：现在新装应用会安装到您设置的默认存储位置（与应用中心安装界面一致）；未设置（每次询问）或该位置不可用时保持原有行为；更新已有应用不会改变其安装位置。\n- 包含 0066 版本及全部此前改进（应用卡片底部窄宽度换行修复、批量卸载权限预检、安装取消时机、自动更新策略保存、版本探测等）。"
     },
     {
       "appname": "com.beijixing.sillytavern",
